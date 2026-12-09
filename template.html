@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille TRAP2</title>
+<meta name="claude:search" content="Veille bibliographique sur le modèle de souris TRAP2 (Fos2A-iCreER, FosTRAP) : liste des articles, préprints, revues et congrès avec auteurs, revue, date, résumé des auteurs et liens vers le texte. On recherche par mot-clé et on filtre par thème (mémoire, cocaïne, peur, douleur…), type ou nouveautés. Page sobre en liste, façon revue de presse scientifique."><style>
+  :root { --fg:#1a1a1a; --mute:#666; --line:#ddd; --bg:#fff; --soft:#f5f5f3; --acc:#0b57d0; --new:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e8e8e6; --mute:#9a9a9a; --line:#3a3a3a; --bg:#161616; --soft:#202020; --acc:#8ab4f8; --new:#f2b8b5; }
+  }
+  :root[data-theme=light] { --fg:#1a1a1a; --mute:#666; --line:#ddd; --bg:#fff; --soft:#f5f5f3; --acc:#0b57d0; --new:#b3261e; }
+  :root[data-theme=dark] { --fg:#e8e8e6; --mute:#9a9a9a; --line:#3a3a3a; --bg:#161616; --soft:#202020; --acc:#8ab4f8; --new:#f2b8b5; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--mute); font-size: 13px; margin-bottom: 16px; }
+  .sub a { color: var(--acc); cursor: pointer; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:2; }
+  .bar input[type=search] { flex:1 1 240px; padding:6px 8px; font:inherit; border:1px solid var(--line); background:var(--bg); color:var(--fg); }
+  .bar select { padding:6px; font:inherit; border:1px solid var(--line); background:var(--bg); color:var(--fg); }
+  .bar label { font-size:13px; color:var(--mute); white-space:nowrap; }
+  .count { font-size:13px; color:var(--mute); margin:12px 0 0; }
+  article { padding:16px 0; border-bottom:1px solid var(--line); }
+  .meta { font-size:12px; color:var(--mute); display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .tag { border:1px solid var(--line); padding:0 6px; font-size:11px; text-transform:uppercase; letter-spacing:.03em; }
+  .tag.new { border-color:var(--new); color:var(--new); font-weight:600; }
+  .tag.coc { background:var(--soft); color:var(--fg); }
+  h2 { font-size:16px; margin:6px 0 4px; line-height:1.35; }
+  h2 a { color:var(--fg); text-decoration:none; }
+  h2 a:hover { color:var(--acc); text-decoration:underline; }
+  .au { font-size:13px; color:var(--mute); }
+  .fr { margin:8px 0 0; }
+  .fr b, .pert b { font-weight:600; }
+  .pert { margin:6px 0 0; padding:6px 10px; background:var(--soft); font-size:14px; }
+  details { margin-top:6px; font-size:14px; }
+  summary { cursor:pointer; color:var(--mute); font-size:13px; }
+  details p { white-space:pre-line; margin:6px 0 0; }
+  .links { margin-top:8px; font-size:13px; display:flex; flex-wrap:wrap; gap:12px; }
+  .links a { color:var(--acc); }
+  .note { font-size:12px; color:var(--mute); margin-top:4px; }
+  button.more { display:block; margin:24px auto; padding:8px 16px; font:inherit; background:var(--bg); color:var(--fg); border:1px solid var(--line); cursor:pointer; }
+  footer { margin-top:32px; font-size:12px; color:var(--mute); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Veille TRAP2</h1>
+  <div class="sub" id="sub"></div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Rechercher (titre, auteur, région, résumé…)">
+    <select id="theme"><option value="">Tous les thèmes</option></select>
+    <select id="type">
+      <option value="">Tous les types</option>
+      <option value="art">Articles publiés</option>
+      <option value="pre">Préprints</option>
+      <option value="rev">Revues</option>
+      <option value="meet">Congrès</option>
+    </select>
+    <select id="sort">
+      <option value="date">Plus récents</option>
+      <option value="add">Ajoutés récemment</option>
+      <option value="cit">Plus cités</option>
+    </select>
+    <label><input type="checkbox" id="onlyNew"> Nouveautés</label>
+    <label><input type="checkbox" id="onlyAbs"> TRAP2 dans le résumé</label>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+  <button class="more" id="more" hidden>Afficher plus</button>
+  <footer>
+    Source : Europe PMC (PubMed, PMC, bioRxiv, medRxiv…). Recherche : TRAP2 / Fos2A-iCreER / FosTRAP dans le titre, le résumé ou le texte intégral.
+    Mise à jour automatique quotidienne. Les résumés affichés sont ceux des auteurs.
+  </footer>
+</main>
+<script>
+const DATA = /*__DATA__*/[];
+const META = /*__META__*/{};
+const THEMES = { cocaine:"Cocaïne / psychostimulants", cocaine_txt:"Cocaïne citée dans le texte intégral", addiction:"Addiction / drogues", cognition:"Mémoire / cognition",
+  peur:"Peur / stress / anxiété", recompense:"Récompense / dopamine", douleur:"Douleur", social:"Comportement social",
+  metabolisme:"Alimentation / métabolisme", sommeil:"Sommeil / éveil", methode:"Méthodes / outils" };
+const NEW_DAYS = 14, PAGE = 40;
+const cut = new Date(Date.now() - NEW_DAYS*864e5).toISOString().slice(0,10);
+const isNew = a => a.add && a.add >= cut;
+const $ = id => document.getElementById(id);
+let shown = PAGE, current = [];
+
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})) { if (k === 'class') e.className = v; else e.setAttribute(k, v); }
+  for (const c of kids) if (c != null && c !== false) e.append(c);
+  return e;
+}
+function link(href, text) { return el('a', {href, target:'_blank', rel:'noopener'}, text); }
+function shortAuthors(s) {
+  if (!s) return 'Auteurs non renseignés';
+  const p = s.replace(/\.$/,'').split(', ');
+  return p.length > 6 ? p.slice(0,3).join(', ') + ', … ' + p[p.length-1] + ` (${p.length} auteurs)` : p.join(', ');
+}
+function bestUrl(a) {
+  if (a.free) return a.free;
+  if (a.doi) return 'https://doi.org/' + a.doi;
+  return `https://europepmc.org/article/${a.src}/${a.k.split(':')[1]}`;
+}
+function card(a) {
+  const meta = el('div', {class:'meta'});
+  if (isNew(a)) meta.append(el('span', {class:'tag new'}, 'Nouveau'));
+  if (a.pre) meta.append(el('span', {class:'tag'}, 'Préprint'));
+  if (a.rev) meta.append(el('span', {class:'tag'}, 'Revue'));
+  if (a.meet) meta.append(el('span', {class:'tag'}, 'Congrès'));
+  meta.append(el('span', {class:'tag'}, a.oa ? 'Accès libre' : 'Accès restreint'));
+  (a.th||[]).forEach(t => meta.append(el('span', {class: 'tag' + (t.startsWith('cocaine') ? ' coc' : '')}, THEMES[t] || t)));
+  meta.append(el('span', {}, `${a.d || ''} · ${a.j || 'Source inconnue'}` + (a.cit ? ` · cité ${a.cit}×` : '')));
+
+  const art = el('article', {},
+    meta,
+    el('h2', {}, link(bestUrl(a), a.t || '(sans titre)')),
+    el('div', {class:'au'}, shortAuthors(a.au) + (a.aff ? ' — ' + a.aff.slice(0,160) : '')));
+  if (a.fr) art.append(el('p', {class:'fr'}, el('b', {}, 'En bref : '), a.fr));
+  if (a.pert) art.append(el('div', {class:'pert'}, el('b', {}, 'Pour vos recherches : '), a.pert));
+  if (a.ab) art.append(el('details', isNew(a) ? {open:''} : {}, el('summary', {}, 'Résumé des auteurs (anglais)'), el('p', {}, a.ab)));
+  else if (a.meet) art.append(el('div', {class:'note'}, 'Recueil de résumés de congrès : ouvrez le document et cherchez « TRAP2 » (Ctrl+F).'));
+  else art.append(el('div', {class:'note'}, 'Pas de résumé disponible dans les bases : ouvrez le lien de l\'article.'));
+  if (!a.inAbs) art.append(el('div', {class:'note'}, 'TRAP2 n\'est pas cité dans le résumé : il apparaît dans le texte intégral (méthodes probablement).'));
+
+  const links = el('div', {class:'links'});
+  if (a.free) links.append(link(a.free, 'Texte intégral gratuit'));
+  if (a.doi) links.append(link('https://doi.org/' + a.doi, a.oa ? 'DOI (éditeur)' : 'Article chez l\'éditeur (accès restreint)'));
+  if (a.pmid) links.append(link(`https://pubmed.ncbi.nlm.nih.gov/${a.pmid}/`, 'PubMed'));
+  links.append(link(`https://europepmc.org/article/${a.src}/${a.k.split(':')[1]}`, 'Europe PMC'));
+  art.append(links);
+  return art;
+}
+function apply() {
+  const q = $('q').value.trim().toLowerCase(), th = $('theme').value, ty = $('type').value, s = $('sort').value;
+  current = DATA.filter(a =>
+    (!th || (a.th||[]).includes(th)) &&
+    (!ty || (ty==='pre' && a.pre) || (ty==='rev' && a.rev) || (ty==='meet' && a.meet) || (ty==='art' && !a.pre && !a.rev && !a.meet)) &&
+    (!$('onlyNew').checked || isNew(a)) &&
+    (!$('onlyAbs').checked || a.inAbs) &&
+    (!q || [a.t,a.au,a.j,a.ab,a.fr,a.aff].join(' ').toLowerCase().includes(q)));
+  const key = s === 'cit' ? (a => a.cit||0) : s === 'add' ? (a => a.add||'') : (a => a.d||'');
+  current.sort((x,y) => key(y) > key(x) ? 1 : key(y) < key(x) ? -1 : 0);
+  shown = PAGE; render();
+}
+function render() {
+  $('count').textContent = `${current.length} publication${current.length>1?'s':''}`;
+  $('list').replaceChildren(...current.slice(0, shown).map(card));
+  $('more').hidden = shown >= current.length;
+}
+for (const [k,v] of Object.entries(THEMES)) $('theme').append(el('option', {value:k}, `${v} (${DATA.filter(a => (a.th||[]).includes(k)).length})`));
+const nNew = DATA.filter(isNew).length;
+$('sub').append(`Mis à jour le ${META.maj || '—'} · ${DATA.length} publications · `);
+const nl = el('a', {}, `${nNew} nouveauté${nNew>1?'s':''} (${NEW_DAYS} derniers jours)`);
+nl.onclick = () => { $('onlyNew').checked = true; $('sort').value = 'add'; apply(); };
+$('sub').append(nl);
+['q','theme','type','sort','onlyNew','onlyAbs'].forEach(id => $(id).addEventListener(id==='q' ? 'input' : 'change', apply));
+$('more').onclick = () => { shown += PAGE; render(); };
+apply();
+</script>
+</body>
+</html>
