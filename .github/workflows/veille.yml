@@ -1,0 +1,54 @@
+name: Veille TRAP2
+
+on:
+  schedule:
+    - cron: '0 5 * * *'   # tous les jours a 5h UTC (6h ou 7h a Paris)
+  workflow_dispatch:       # bouton "Run workflow" pour lancer a la main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille-trap2
+  cancel-in-progress: false
+
+jobs:
+  mise-a-jour:
+    runs-on: windows-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ranger les fichiers envoyes a la racine (premier lancement)
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Force data, site | Out-Null
+          foreach ($f in 'articles.json','journal.log','resumes_fr.json') { if (Test-Path $f) { Move-Item -Force $f "data/$f" } }
+          foreach ($f in 'template.html','index.html') { if (Test-Path $f) { Move-Item -Force $f "site/$f" } }
+
+      - name: Collecte Europe PMC et generation du site
+        shell: powershell
+        run: ./veille.ps1
+
+      - name: Enregistrer les donnees dans le depot
+        shell: powershell
+        run: |
+          git config user.name "veille-trap2"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) { git commit -m "Mise a jour quotidienne"; git push }
+          exit 0
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
