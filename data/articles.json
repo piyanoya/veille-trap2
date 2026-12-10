@@ -360,7 +360,7 @@
                        "recompense",
                        "cocaine_txt"
                    ],
-        "keywords":  "Stress; Reward; Anhedonia; Corticotropin-releasing Hormone; Pvt; Paraventricular Thalamic Nucleus; Crhr1; Early-life Adversity; Cp: Neuroscience; Actively Translated Genes; Activity-dependent Genetic Labeling",
+        "keywords":  "Stress; Reward; Anhedonia; Corticotropin-releasing Hormone; Pvt; Paraventricular Thalamic Nucleus; Crhr1; Cp: Neuroscience; Early-life Adversity; Activity-dependent Genetic Labeling; Actively Translated Genes",
         "abstract":  "Early-life adversity (ELA) is strongly linked to emotional disorders characterized by dysregulated reward behaviors. However, the mechanisms by which transient neonatal experiences generate enduring, sex-specific alterations in brain function remain unresolved. Paraventricular thalamus (PVT) neurons are selectively activated during ELA and contribute to disrupted adult reward behaviors. Here, we explore the molecular mechanisms behind these enduring, sex-specific disruptions. Combining activity-dependent genetic labeling with translating ribosome affinity purification, we find distinct gene translation programs in ELA and control mice of both sexes. Notably, the receptor for the neuropeptide corticotropin-releasing hormone receptor type 1 (Crhr1), is differentially expressed across rearing and sex in response to reward. CRISPR-Cas9-mediated Crhr1 deletion exclusively in early-life-activated PVT neurons normalizes reward behaviors in both male and female adult ELA mice. Thus, CRHR1 signaling in adult PVT neurons activated by ELA is a required and potentially targetable mechanism underlying sex-specific, ELA-induced disruptions of reward behaviors.",
         "added":  "2026-10-14"
     },
@@ -473,7 +473,7 @@
                        "recompense",
                        "methode"
                    ],
-        "keywords":  "Reward; Anhedonia; Early-life Stress; Paraventricular Thalamus; Trap2; Genetic Tagging",
+        "keywords":  "Reward; Anhedonia; Early-life Stress; Paraventricular Thalamus; Genetic Tagging; Trap2",
         "abstract":  "Background : Early-life adversity (ELA) is a strong risk factor for psychiatric disorders characterized by disrupted reward processing, but the neural mechanisms linking early-life experience to adult behavior remain poorly understood.\nMethods : Using activity-dependent genetic tagging (TRAP2) in mice, we labeled activated populations of neurons during ELA or control rearing in the first postnatal week. In adults, we assessed hedonic consumption while chemogenetically silencing or activating early-life activated (TRAPed) paraventricular nucleus of the thalamus (PVT) neurons in the anterior and posterior PVT, and performed neuronal reactivation analyses following reward consumption.\nResults : ELA robustly and selectively activates PVT neurons, in a sex-specific manner. Hedonic consumption is reduced in ELA-reared adult males and aberrantly augmented in ELA-reared females. These opposing phenotypes are reversed by chemogenetic manipulation of TRAPed PVT neurons. Silencing anterior PVT neurons normalizes hedonic consumption in ELA males, while activating them in control males mimics the ELA phenotype. Conversely, silencing posterior PVT neurons attenuates excessive hedonic consumption in ELA females, while their activation rescues anhedonia-like behavior in ELA males. Thus, anterior PVT TRAPed neurons may support anhedonia, while their posterior counterparts may play a prohedonic role. Accordingly, PVT neurons engaged during ELA are re-recruited during adult reward consumption in a sex- and region-specific manner.\nConclusions : These findings establish the PVT as a key correlate and long-term mediator of ELA consequences on reward behaviors. Notably, the anterior and posterior PVT subregions exert opposing, sex-dependent influences on hedonic consummatory behaviors.",
         "added":  "2026-10-03"
     },
@@ -10009,7 +10009,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC9734098",
-        "citedBy":  27,
+        "citedBy":  30,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
