@@ -1704,7 +1704,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC13197152",
-        "citedBy":  4,
+        "citedBy":  5,
         "isMeeting":  false,
         "trap2InAbstract":  true,
         "themes":  [
@@ -8324,7 +8324,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://www.ncbi.nlm.nih.gov/pmc/articles/12006847",
-        "citedBy":  12,
+        "citedBy":  13,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
