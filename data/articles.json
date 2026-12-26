@@ -5349,7 +5349,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC13084542",
-        "citedBy":  29,
+        "citedBy":  33,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -5968,7 +5968,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC12162242",
-        "citedBy":  4,
+        "citedBy":  5,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -7193,7 +7193,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC11419921",
-        "citedBy":  1,
+        "citedBy":  2,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -11403,7 +11403,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC8994550",
-        "citedBy":  26,
+        "citedBy":  28,
         "isMeeting":  false,
         "trap2InAbstract":  true,
         "themes":  [
@@ -12181,14 +12181,14 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC8024575",
-        "citedBy":  47,
+        "citedBy":  52,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
                        "cognition",
                        "cocaine_txt"
                    ],
-        "keywords":  "Synaptic Connectivity; Memory Persistence; Memory Engram; Cellular Feedback Loops; Engram Cell Network",
+        "keywords":  "Synaptic Connectivity; Memory Persistence; Memory Engram; Engram Cell Network; Cellular Feedback Loops",
         "abstract":  "The ability to store and retrieve learned information over prolonged periods of time is an essential and intriguing property of the brain. Insight into the neurobiological mechanisms that underlie memory consolidation is of utmost importance for our understanding of memory persistence and how this is affected in memory disorders. Recent evidence indicates that a given memory is encoded by sparsely distributed neurons that become highly activated during learning, so-called engram cells. Research by us and others confirms the persistent nature of cortical engram cells by showing that these neurons are required for memory expression up to at least 1 month after they were activated during learning. Strengthened synaptic connectivity between engram cells is thought to ensure reactivation of the engram cell network during retrieval. However, given the continuous integration of new information into existing neuronal circuits and the relatively rapid turnover rate of synaptic proteins, it is unclear whether a lasting learning-induced increase in synaptic connectivity is mediated by stable synapses or by continuous dynamic turnover of synapses of the engram cell network. Here, we first discuss evidence for the persistence of engram cells and memory-relevant adaptations in synaptic plasticity, and then propose models of synaptic adaptations and molecular mechanisms that may support memory persistence through the maintenance of enhanced synaptic connectivity within an engram cell network.",
         "added":  "2021-03-24"
     },
@@ -13212,7 +13212,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC6641575",
-        "citedBy":  43,
+        "citedBy":  46,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -13377,7 +13377,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC5912347",
-        "citedBy":  377,
+        "citedBy":  382,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -13597,7 +13597,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC3782391",
-        "citedBy":  702,
+        "citedBy":  719,
         "isMeeting":  false,
         "trap2InAbstract":  true,
         "themes":  [
