@@ -3188,7 +3188,7 @@
                        "peur",
                        "methode"
                    ],
-        "keywords":  "Transcriptome; Mouse Prefrontal Cortex; Projectome; Spider-Seq; Spatial-omics",
+        "keywords":  "Transcriptome; Mouse Prefrontal Cortex; Projectome; Spatial-omics; Spider-Seq",
         "abstract":  "Deciphering the connectome, anatomy, transcriptome and spatial-omics integrated multi-modal brain atlas and its underlying organization principles remains a great challenge. We developed a Single-cell Projectome-transcriptome In situ Deciphering Sequencing (SPIDER-Seq) technique by combining viral barcoding tracing with single-cell sequencing and spatial-omics. This empowers us to delineate an integrated single-cell spatial molecular, cellular, anatomic and projectomic atlas of the mouse prefrontal cortex (PFC). The projectomic and transcriptomic cell clusters display distinct modular organization principles, but are coordinately configured in the PFC. The projection neurons gradiently occupied different territories in the PFC aligning with their wiring patterns. Importantly, they show higher co-projection probability to the downstream nuclei with reciprocal circuit connections. Moreover, we integrated the projectomic atlas with its distinct spectrum of neurotransmitters/neuropeptides with their receptor-related gene profiles in order to demonstrate the PFC neural signal transmission network, by which means we uncovered potential mechanisms underlying the complexity and specificity of neural transmission. Finally, leveraging machine learning, we predicted neuron projections with high accuracy by combining gene profiles and spatial information. As a proof of concept, we used this model to predict projections of fear recall engram neurons. This study facilitates our understanding of the brain multi-modal network and neural computation.",
         "added":  "2026-01-16"
     },
@@ -5691,7 +5691,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC12008573",
-        "citedBy":  2,
+        "citedBy":  3,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -7559,7 +7559,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC11377168",
-        "citedBy":  13,
+        "citedBy":  14,
         "isMeeting":  false,
         "trap2InAbstract":  true,
         "themes":  [
@@ -8881,7 +8881,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC10620513",
-        "citedBy":  3,
+        "citedBy":  4,
         "isMeeting":  false,
         "trap2InAbstract":  true,
         "themes":  [
@@ -13460,7 +13460,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC5723384",
-        "citedBy":  373,
+        "citedBy":  406,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
