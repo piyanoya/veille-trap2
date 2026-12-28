@@ -8601,7 +8601,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC10842737",
-        "citedBy":  24,
+        "citedBy":  28,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -8609,7 +8609,7 @@
                        "peur",
                        "methode"
                    ],
-        "keywords":  "Memory; Mouse; Amygdala; Optogenetics; Memory Generalization; Memory Linking; Cp: Neuroscience; Scflare2; Coding Schemes; Engram Ensembles; Neuronal-activity-dependent Tagging Systems",
+        "keywords":  "Memory; Mouse; Amygdala; Optogenetics; Memory Generalization; Cp: Neuroscience; Memory Linking; Coding Schemes; Scflare2; Engram Ensembles; Neuronal-activity-dependent Tagging Systems",
         "abstract":  "How memories are organized in the brain influences whether they are remembered discretely versus linked with other experiences or whether generalized information is applied to entirely novel situations. Here, we used scFLARE2 (single-chain fast light- and activity-regulated expression 2), a temporally precise tagging system, to manipulate mouse lateral amygdala neurons active during one of two 3 min threat experiences occurring close (3 h) or further apart (27 h) in time. Silencing scFLARE2-tagged neurons showed that two threat experiences occurring at distal times are dis-allocated to orthogonal engram ensembles and remembered discretely, whereas the same two threat experiences occurring in close temporal proximity are linked via co-allocation to overlapping engram ensembles. Moreover, we found that co-allocation mediates memory generalization applied to a completely novel stimulus. These results indicate that endogenous temporal evolution of engram ensemble neuronal excitability determines how memories are organized and remembered and that this would not be possible using conventional immediate-early gene-based tagging methods.",
         "added":  "2023-12-15"
     },
@@ -9360,7 +9360,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC10366183",
-        "citedBy":  43,
+        "citedBy":  48,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -10344,7 +10344,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC9839870",
-        "citedBy":  25,
+        "citedBy":  29,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -12773,7 +12773,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC7410267",
-        "citedBy":  169,
+        "citedBy":  171,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
