@@ -1535,7 +1535,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC13501785",
-        "citedBy":  0,
+        "citedBy":  1,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -4904,7 +4904,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC13632916",
-        "citedBy":  51,
+        "citedBy":  62,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -6442,7 +6442,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC11860247",
-        "citedBy":  31,
+        "citedBy":  32,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -11094,7 +11094,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC9304991",
-        "citedBy":  11,
+        "citedBy":  12,
         "isMeeting":  false,
         "trap2InAbstract":  true,
         "themes":  [
@@ -12519,7 +12519,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC7645181",
-        "citedBy":  35,
+        "citedBy":  40,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -13074,7 +13074,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC6931098",
-        "citedBy":  113,
+        "citedBy":  118,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
