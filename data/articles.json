@@ -115,6 +115,33 @@
         "added":  "2026-12-02"
     },
     {
+        "key":  "MED:43118931",
+        "source":  "MED",
+        "id":  "43118931",
+        "pmid":  "43118931",
+        "pmcid":  "PMC13846944",
+        "doi":  "10.1016/j.cell.2026.11.004",
+        "title":  "A BRINP3-derived peptide suppresses food ingestion without taste aversion.",
+        "authors":  "Lone J, Lubna MA, To M, Wiggenhorn A, de Andrade Carvalho VM, Hwang FJ, Coassolo L, Reghupaty SC, Zhang Z, Lakshminarasimhan R, Tanaka S, Nguyen Q, Madsen JS, Shao Y, Sun H, Sigvardsen CM, Breum AW, Rose L, Kornum BR, Jensen KL, Blank N, Wat LW, Mandujano MA, Vermaas YZ, Terasaki A, Hohmann EF, Trinh KD, Qin P, Hansen KS, Kristensen K, Larsen MR, Vo N, Li EK, Zdravkovic S, Sasse S, Howitt BE, Londhe AD, Nalbandian M, Kraft PE, Li YK, Okwan-Duodu D, Thaiss CA, Hay-Schmidt A, Blau HM, Grunddal KV, Richter EA, Gloyn AL, Kristiansen K, Hauser AS, Ding JB, Shah NM, Danneskiold-Samsøe NB, Svensson KJ.",
+        "lastAuthorAffiliation":  "Department of Pathology, Stanford University School of Medicine, Stanford, CA 94305, USA; Stanford Diabetes Research Center, Stanford University School of Medicine, Stanford, CA 94305, USA; Sarafan ChEM-H, Stanford University, Stanford, CA 94305, USA; Wu Tsai Human Performance Alliance, Stanford University, Stanford, CA, USA; Arc Institute, Palo Alto, CA, USA; Stanford Cardiovascular Institute, Stanford University School of Medicine, Stanford, CA, USA. Electronic address: katrinjs@stanford.edu.",
+        "journal":  "Cell",
+        "year":  "2026",
+        "pubDate":  "2026-12-01",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC13846944",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "metabolisme"
+                   ],
+        "keywords":  "Obesity; Feeding; Neuropeptide",
+        "abstract":  "Energy balance is controlled by neural and endocrine pathways, yet the circuits that selectively suppress food ingestion without causing aversive responses remain incompletely defined. Here, we identify BRP3, a 26-mer peptide cleaved from the BMI-associated gene BRINP3 (BMP/retinoic acid inducible neural specific 3). Pharmacological administration of BRP3 to mice induced rapid, dose-dependent suppression of food intake, delayed gastric emptying, and caused weight loss in diet-induced obese and leptin-deficient mice. BRP3 reduced feeding without taste aversion or major locomotor suppression. Brain activity mapping showed activity in the paraventricular hypothalamus, and BRP3 increased firing of neurons in hypothalamic slices. FosTRAP-guided chemogenetic inhibition of BRP3-responsive hypothalamic neurons abolished BRP3-induced feeding suppression while preserving semaglutide-induced suppression, revealing distinct neuronal pathways. BRP3 was detected in mouse and human tissues and circulation, and whole-body Brinp3 deficiency increased susceptibility to hyperphagia and obesity. Together, these findings identify BRP3 as a pharmacological peptide that suppresses feeding through hypothalamic circuits that are independent of GLP-1 signaling.",
+        "added":  "2026-12-01"
+    },
+    {
         "key":  "MED:43080155",
         "source":  "MED",
         "id":  "43080155",
@@ -140,33 +167,6 @@
                    ],
         "keywords":  "Feeding behaviour; Ghrelin; DMH; Motivation; Fos‐trap",
         "abstract":  "The dorsomedial hypothalamus (DMH) harbours neurones implicated in energy balance regulation and feeding behaviour. A sub-population of DMH neurones express the ghrelin receptor (GHSR), suggesting that this region may contribute to behaviour elicited by ghrelin, a hunger hormone. However, the functional significance of ghrelin-responsive DMH neurones remains poorly understood. We used activity-dependent labelling (Fos-TRAP) in male and female mice to capture (or \"TRAP\") neuronal ensembles in the DMH activated (expressing the activity marker Fos) by ghrelin at the end of an overnight fast, a condition expected to facilitate ghrelin-induced activation/Fos expression. Several weeks later, we chemogenetically reactivated this ensemble to determine its contribution to feeding-related behaviours. The neurochemical identity of the reactivated population was assessed using RNAscope. Chemogenetic reactivation of the fasting-facilitated, ghrelin-recruited DMH neuronal ensemble increased food intake and altered meal patterns in both sexes. In males, reactivation also increased food-motivated behaviour (assessed using a progressive ratio nose-poking task), whereas in females it reduced preference for a CNO-paired chamber, indicating a shift towards negative valence. RNAscope analysis revealed increased recruitment of NPY- and Ghsr-expressing neurones following reactivation, although a substantial proportion of the activated population did not express either marker, indicating that much of the ensemble remains molecularly uncharacterized. These findings identify a fasting-facilitated, ghrelin-responsive neuronal ensemble within the DMH whose reactivation influences multiple feeding-related behaviours. Together, these findings suggest that the DMH contributes to the behavioural organisation of hunger-related states, linking ghrelin-sensitive neuronal activity to feeding, motivation and valence-related responses.",
-        "added":  "2026-12-01"
-    },
-    {
-        "key":  "MED:43118931",
-        "source":  "MED",
-        "id":  "43118931",
-        "pmid":  "43118931",
-        "pmcid":  "PMC13846944",
-        "doi":  "10.1016/j.cell.2026.11.004",
-        "title":  "A BRINP3-derived peptide suppresses food ingestion without taste aversion.",
-        "authors":  "Lone J, Lubna MA, To M, Wiggenhorn A, de Andrade Carvalho VM, Hwang FJ, Coassolo L, Reghupaty SC, Zhang Z, Lakshminarasimhan R, Tanaka S, Nguyen Q, Madsen JS, Shao Y, Sun H, Sigvardsen CM, Breum AW, Rose L, Kornum BR, Jensen KL, Blank N, Wat LW, Mandujano MA, Vermaas YZ, Terasaki A, Hohmann EF, Trinh KD, Qin P, Hansen KS, Kristensen K, Larsen MR, Vo N, Li EK, Zdravkovic S, Sasse S, Howitt BE, Londhe AD, Nalbandian M, Kraft PE, Li YK, Okwan-Duodu D, Thaiss CA, Hay-Schmidt A, Blau HM, Grunddal KV, Richter EA, Gloyn AL, Kristiansen K, Hauser AS, Ding JB, Shah NM, Danneskiold-Samsøe NB, Svensson KJ.",
-        "lastAuthorAffiliation":  "Department of Pathology, Stanford University School of Medicine, Stanford, CA 94305, USA; Stanford Diabetes Research Center, Stanford University School of Medicine, Stanford, CA 94305, USA; Sarafan ChEM-H, Stanford University, Stanford, CA 94305, USA; Wu Tsai Human Performance Alliance, Stanford University, Stanford, CA, USA; Arc Institute, Palo Alto, CA, USA; Stanford Cardiovascular Institute, Stanford University School of Medicine, Stanford, CA, USA. Electronic address: katrinjs@stanford.edu.",
-        "journal":  "Cell",
-        "year":  "2026",
-        "pubDate":  "2026-12-01",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13846944",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "metabolisme"
-                   ],
-        "keywords":  "Obesity; Feeding; Neuropeptide",
-        "abstract":  "Energy balance is controlled by neural and endocrine pathways, yet the circuits that selectively suppress food ingestion without causing aversive responses remain incompletely defined. Here, we identify BRP3, a 26-mer peptide cleaved from the BMI-associated gene BRINP3 (BMP/retinoic acid inducible neural specific 3). Pharmacological administration of BRP3 to mice induced rapid, dose-dependent suppression of food intake, delayed gastric emptying, and caused weight loss in diet-induced obese and leptin-deficient mice. BRP3 reduced feeding without taste aversion or major locomotor suppression. Brain activity mapping showed activity in the paraventricular hypothalamus, and BRP3 increased firing of neurons in hypothalamic slices. FosTRAP-guided chemogenetic inhibition of BRP3-responsive hypothalamic neurons abolished BRP3-induced feeding suppression while preserving semaglutide-induced suppression, revealing distinct neuronal pathways. BRP3 was detected in mouse and human tissues and circulation, and whole-body Brinp3 deficiency increased susceptibility to hyperphagia and obesity. Together, these findings identify BRP3 as a pharmacological peptide that suppresses feeding through hypothalamic circuits that are independent of GLP-1 signaling.",
         "added":  "2026-12-01"
     },
     {
@@ -222,6 +222,33 @@
         "keywords":  "Visual cortex; Deafness; Cortical Plasticity; Cross-modal Plasticity; Compensatory Plasticity",
         "abstract":  "The ability of the brain to undergo plastic changes throughout the lifespan of an organism is essential to optimize its interactions with its environment. Adaptation to sensory loss is observed as cross-modal recruitment of the cortical areas deprived of their own sensory inputs by the spared senses and as compensatory plasticity of the spared cortical areas. The former is thought to increase the cortical resource for processing information related to the spared modalities, and the latter is thought to refine the spared senses. In animal models, synaptic plasticity and circuit-level plasticity have been observed in both the deprived primary sensory cortex and the spared primary sensory cortices. In this study, we examined how the primary visual cortex (V1) adapts to cross-modal auditory deprivation initiated in adult mice of both sexes. To do this, we recorded the stimulus-evoked neural activity in V1 layer 2/3 (L2/3) using two-photon calcium imaging and presented visual stimuli restricted to either the central or the peripheral visual field. We found that adult-onset deafening intensified the attenuation of stimulus-evoked responses to a range of stimuli, largely in the medial V1 representing the peripheral monocular visual field, without affecting the population decoding capability. Furthermore, adult-onset deaf mice exhibited selective behavioral improvement on peripheral visual acuity for detecting static gratings, without changes in contrast sensitivity for detecting moving gratings. Our findings suggest enhancement of neural attenuation may support compensatory plasticity in adult V1, which may benefit the stimulus encoding efficiency to improve detection of fine peripheral visual features.",
         "added":  "2026-11-18"
+    },
+    {
+        "key":  "PPR:PPR1367491",
+        "source":  "PPR",
+        "id":  "PPR1367491",
+        "pmid":  null,
+        "pmcid":  null,
+        "doi":  "10.64898/2026.11.11.765886",
+        "title":  "Learned attraction replaces innate aversion in the evolution of an olfactory response in Mus musculus",
+        "authors":  "Conway PB, Wang Z, Shettigar N, Urrieta E, McCrea Í, Dennis E, Ryan TJ.",
+        "lastAuthorAffiliation":  "School of Biochemistry and Immunology, , ,",
+        "journal":  "bioRxiv",
+        "year":  "2026",
+        "pubDate":  "2026-11-13",
+        "isPreprint":  true,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/article/PPR/PPR1367491",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "cognition"
+                   ],
+        "keywords":  "",
+        "abstract":  "Summary : The evolution of behavior is typically attributed to changes in innate circuitry, but learning can also drive behavioral evolution. Mus musculus evolved to produce trimethylamine (TMA) and behaviorally approach it, unlike the ancestral response retained by other mammals including Mus caroli . Here we demonstrate that this attraction is not innate but learned, depending on developmental TMA exposure. Whole brain immediate-early gene mapping reveals experience-dependent patterns of activation in response to TMA olfaction. Using activity-dependent TRAP2 labelling, we find that TMA-responsive neurons in the anterior olfactory nucleus are necessary and sufficient for attraction, consistent with a memory engram. Meanwhile, Mus caroli’s innate aversion depends on excitatory neurons in the posterior cortical amygdala. These results demonstrate how innate and learned circuitry both contribute to behavioral evolution in mammals.",
+        "added":  "2026-12-30"
     },
     {
         "key":  "MED:43019055",
@@ -590,30 +617,30 @@
         "added":  "2026-10-03"
     },
     {
-        "key":  "MED:42946779",
+        "key":  "MED:42805184",
         "source":  "MED",
-        "id":  "42946779",
-        "pmid":  "42946779",
-        "pmcid":  "PMC13714286",
-        "doi":  "10.1038/s41467-026-78007-9",
-        "title":  "A pharynx-to-brain sensory pathway mediates swallowing-like behavior evoked by mechanical stimulation.",
-        "authors":  "Pei Q, Huo L, Cao J, Lai X, Ye Z, Li D, Zou W, Shang C.",
-        "lastAuthorAffiliation":  "School of Basic Medical Sciences, The Fifth Affiliated Hospital, Guangzhou National Laboratory, Guangzhou Medical University, Guangzhou, China. shang_congping@gzlab.ac.cn.",
-        "journal":  "Nature communications",
+        "id":  "42805184",
+        "pmid":  "42805184",
+        "pmcid":  "PMC13650988",
+        "doi":  "10.1016/j.neuron.2026.08.029",
+        "title":  "A molecular and spinal circuit basis for the functional segregation of itch and pain.",
+        "authors":  "Noh MC, Corrigan KA, Williams SG, Peirs C, Leone MJ, Headrick DJ, Guvercin M, Lee S, Phan BN, Zhao X, Henry DA, Yeramosu D, Babu S, Brown AR, Van De Weerd R, Dum RP, Mathys H, Pfenning AR, Seal RP.",
+        "lastAuthorAffiliation":  "Department of Neurobiology, University of Pittsburgh, Pittsburgh, PA, USA; Pittsburgh Center for Pain Research, University of Pittsburgh, Pittsburgh, PA, USA. Electronic address: rpseal@pitt.edu.",
+        "journal":  "Neuron",
         "year":  "2026",
         "pubDate":  "2026-09-28",
         "isPreprint":  false,
         "isReview":  false,
         "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13714286",
-        "citedBy":  1,
+        "freeUrl":  "https://europepmc.org/articles/PMC13650988",
+        "citedBy":  2,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
-
+                       "douleur"
                    ],
-        "keywords":  "",
-        "abstract":  "As sharing the anatomical entrance to the larynx, swallowing plays not only an important role in food and water intake, but also a major role in defensive mechanism for preventing the risk of foreign matter aspiration. Besides water/acid, the mechanical stimulation of food or foreign matter could induce swallowing, yet the relevant sensory pathways remain poorly understood. Here, using male mice as a model, we clarify that vagal sensory neurons expressing Piezo2 responsibly transmit swallowing induced mechanical stimuli from the pharynx to tyrosine hydroxylase positive (TH + ) neurons in the nucleus of the solitary tract (NTS), then to ambiguus nucleus/rostral ventrolateral medulla (Amb/RVLM complex). Specific activation of Piezo2+ vagal sensory neurons or TH + NTS neurons can induce swallowing behavior. Either inhibition of TH + NTS neurons or Piezo2 knockout in vagal sensory neurons can abolish swallowing reflex. Notably, we elucidate that the TH + NTS-Amb/RVLM pathway serves as a shared downstream pathway for both mechanical and chemical stimuli-elicited swallowing. Collectively, we describe a pharynx-to-brain sensory pathway that provides a basis for central integration of swallowing and airway defensive reflexes.",
+        "keywords":  "Neuropathic pain; dorsal horn; Chronic pain; Transcriptomics; Itch; Neural Circuits; Mechanical Allodynia; Gastrin-releasing Peptide Receptor; Genomic Enhancers; Polyneuropathic Pain",
+        "abstract":  "The dorsal horn is remarkably diverse, yet how this cellular complexity enables discrimination of sensory modalities remains a fundamental question. Neurons expressing the gastrin-releasing peptide receptor (Grpr+) have long been considered dedicated to itch, yet broad activation also evokes pain-related behavior. Whether Grpr+ neurons are required for pain and how itch- and pain-related functions are organized within this population remain unresolved. Here, we show that Grpr+ neurons comprise functionally distinct subpopulations defined by tachykinin-1 (Tac1) and correspond to species-conserved transcriptomic subtypes. Convergent loss- and gain-of-function approaches show that the Tac1- subpopulation is required for chemical itch, whereas a bombesin-insensitive, Tac1-enriched population is necessary for mechanical hypersensitivity across diverse injury states. Computationally identified enhancers provide subtype-enriched genetic access, confirming their roles in itch, mechanical hypersensitivity, and sustained pain. The findings resolve functional diversity within the Grpr+ population, including identification of a convergent node for mechanical hypersensitivity, and provide subtype-enriched tools for further investigation.",
         "added":  "2026-09-28"
     },
     {
@@ -644,30 +671,30 @@
         "added":  "2026-12-18"
     },
     {
-        "key":  "MED:42805184",
+        "key":  "MED:42946779",
         "source":  "MED",
-        "id":  "42805184",
-        "pmid":  "42805184",
-        "pmcid":  "PMC13650988",
-        "doi":  "10.1016/j.neuron.2026.08.029",
-        "title":  "A molecular and spinal circuit basis for the functional segregation of itch and pain.",
-        "authors":  "Noh MC, Corrigan KA, Williams SG, Peirs C, Leone MJ, Headrick DJ, Guvercin M, Lee S, Phan BN, Zhao X, Henry DA, Yeramosu D, Babu S, Brown AR, Van De Weerd R, Dum RP, Mathys H, Pfenning AR, Seal RP.",
-        "lastAuthorAffiliation":  "Department of Neurobiology, University of Pittsburgh, Pittsburgh, PA, USA; Pittsburgh Center for Pain Research, University of Pittsburgh, Pittsburgh, PA, USA. Electronic address: rpseal@pitt.edu.",
-        "journal":  "Neuron",
+        "id":  "42946779",
+        "pmid":  "42946779",
+        "pmcid":  "PMC13714286",
+        "doi":  "10.1038/s41467-026-78007-9",
+        "title":  "A pharynx-to-brain sensory pathway mediates swallowing-like behavior evoked by mechanical stimulation.",
+        "authors":  "Pei Q, Huo L, Cao J, Lai X, Ye Z, Li D, Zou W, Shang C.",
+        "lastAuthorAffiliation":  "School of Basic Medical Sciences, The Fifth Affiliated Hospital, Guangzhou National Laboratory, Guangzhou Medical University, Guangzhou, China. shang_congping@gzlab.ac.cn.",
+        "journal":  "Nature communications",
         "year":  "2026",
         "pubDate":  "2026-09-28",
         "isPreprint":  false,
         "isReview":  false,
         "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13650988",
-        "citedBy":  2,
+        "freeUrl":  "https://europepmc.org/articles/PMC13714286",
+        "citedBy":  1,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
-                       "douleur"
+
                    ],
-        "keywords":  "Neuropathic pain; dorsal horn; Chronic pain; Transcriptomics; Itch; Neural Circuits; Mechanical Allodynia; Gastrin-releasing Peptide Receptor; Genomic Enhancers; Polyneuropathic Pain",
-        "abstract":  "The dorsal horn is remarkably diverse, yet how this cellular complexity enables discrimination of sensory modalities remains a fundamental question. Neurons expressing the gastrin-releasing peptide receptor (Grpr+) have long been considered dedicated to itch, yet broad activation also evokes pain-related behavior. Whether Grpr+ neurons are required for pain and how itch- and pain-related functions are organized within this population remain unresolved. Here, we show that Grpr+ neurons comprise functionally distinct subpopulations defined by tachykinin-1 (Tac1) and correspond to species-conserved transcriptomic subtypes. Convergent loss- and gain-of-function approaches show that the Tac1- subpopulation is required for chemical itch, whereas a bombesin-insensitive, Tac1-enriched population is necessary for mechanical hypersensitivity across diverse injury states. Computationally identified enhancers provide subtype-enriched genetic access, confirming their roles in itch, mechanical hypersensitivity, and sustained pain. The findings resolve functional diversity within the Grpr+ population, including identification of a convergent node for mechanical hypersensitivity, and provide subtype-enriched tools for further investigation.",
+        "keywords":  "",
+        "abstract":  "As sharing the anatomical entrance to the larynx, swallowing plays not only an important role in food and water intake, but also a major role in defensive mechanism for preventing the risk of foreign matter aspiration. Besides water/acid, the mechanical stimulation of food or foreign matter could induce swallowing, yet the relevant sensory pathways remain poorly understood. Here, using male mice as a model, we clarify that vagal sensory neurons expressing Piezo2 responsibly transmit swallowing induced mechanical stimuli from the pharynx to tyrosine hydroxylase positive (TH + ) neurons in the nucleus of the solitary tract (NTS), then to ambiguus nucleus/rostral ventrolateral medulla (Amb/RVLM complex). Specific activation of Piezo2+ vagal sensory neurons or TH + NTS neurons can induce swallowing behavior. Either inhibition of TH + NTS neurons or Piezo2 knockout in vagal sensory neurons can abolish swallowing reflex. Notably, we elucidate that the TH + NTS-Amb/RVLM pathway serves as a shared downstream pathway for both mechanical and chemical stimuli-elicited swallowing. Collectively, we describe a pharynx-to-brain sensory pathway that provides a basis for central integration of swallowing and airway defensive reflexes.",
         "added":  "2026-09-28"
     },
     {
@@ -1073,7 +1100,7 @@
         "doi":  "10.64898/2026.08.10.744052",
         "title":  "An area postrema GLP-1R to NTS pathway dissociates semaglutide-induced satiation, nausea and reduced food motivation from satiety",
         "authors":  "Jones LA, Cross E, Song Y, Monaco N, Claxton P, Yu Y, Trapp S, Adriaenssens A, Brierley DI.",
-        "lastAuthorAffiliation":  "UCL Centre for Cardiovascular and Metabolic Neuroscience, Department of Neuroscience, Physiology and Pharmacology, , Gower St , ,",
+        "lastAuthorAffiliation":  "",
         "journal":  "bioRxiv",
         "year":  "2026",
         "pubDate":  "2026-08-16",
@@ -1081,7 +1108,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/article/PPR/PPR1299763",
-        "citedBy":  1,
+        "citedBy":  2,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -1293,6 +1320,33 @@
         "added":  "2026-07-27"
     },
     {
+        "key":  "MED:42418582",
+        "source":  "MED",
+        "id":  "42418582",
+        "pmid":  "42418582",
+        "pmcid":  "PMC13344370",
+        "doi":  "10.1126/sciadv.aec8032",
+        "title":  "Parallel anterior cingulate cortex pathways underlie dissociable social and attentional outputs.",
+        "authors":  "Wang F, Chen M, Lyu M, Zhang Y, Sun H, Lu Y, Cui D, Xu W, Lyu Y, Zhai Y, Han J, Li J, Xu H, Wang W, Chen L, Ma X, Li Y.",
+        "lastAuthorAffiliation":  "Department of Psychiatry, The First Affiliated Hospital of Xi\u0027an Jiaotong University, Xi\u0027an 710061, China.",
+        "journal":  "Science advances",
+        "year":  "2026",
+        "pubDate":  "2026-07-08",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC13344370",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "social"
+                   ],
+        "keywords":  "",
+        "abstract":  "The neural mechanisms coordinating social behavior and attentional control are often disrupted together in individuals with neuropsychiatric disorders such as autism spectrum disorder (ASD); however, how distinct circuits within a shared brain region separately regulate these functions remains unclear. Here, we identified two functionally distinct subpopulations of glutamatergic neurons in the anterior cingulate cortex (ACC) that project to different downstream targets: the zona incerta (ZI) and the limbic sector of the thalamic reticular nucleus (lTRN). These two ACC subpopulations differentially mediate social interaction and attentional allocation. Deficits in both behaviors were observed in Shank3b mutant ASD model mice. Optogenetic activation of the ACC→ZI circuit rescued social impairments, whereas activation of the ACC→lTRN pathway restored attentional performance. Our findings reveal dissociable ACC subpopulations and their downstream circuits for social and attentional behaviors, providing circuit-level insights that may inform future research on modulating related symptoms in patients with psychiatric disorders.",
+        "added":  "2026-07-08"
+    },
+    {
         "key":  "MED:42420261",
         "source":  "MED",
         "id":  "42420261",
@@ -1320,33 +1374,6 @@
                    ],
         "keywords":  "",
         "abstract":  "Irritability is common and often impairing, especially in youth, and evidence-based, effective treatments are lacking. Frustration is the emotional and behavioral response to the omission, decrease, or delay of an expected reward. Frustration responses, including increased activity and aggression, are evolutionarily conserved. Evidence suggests that maladaptive frustration responses may be a central mechanism in irritability e.g., the developmentally inappropriate temper outbursts that are the most prominent symptom of irritability can represent an exaggeration of the normatively increased activity seen in response to frustration. Thus, cross-species studies of frustration provide a translational approach to research on irritability that could elucidate pathophysiological mechanisms and provide novel treatment targets. We review animal and human studies on frustration, highlighting major findings and opportunities for cross-species work. Currently, animal studies of frustration provide detailed behavioral data but relatively limited data on neurobiology or individual differences. Animal studies determined the behavioral effects of frustrative non-reward (FNR), emphasizing increased activity, built a conceptual framework to explain them, and started the investigation of the underling neural mechanisms. The relatively small body of literature on animal neurobiology underlying FNR, compared to behavioral evidence, highlights opportunities for more future research in this area. Validating animal work, human studies show that FNR increases invigorated behaviors and resistance to extinction. Human neuroimaging implicates dopaminergic, emotion, and pain-processing circuits in behavioral and emotional responses. Emerging evidence links irritability to altered neural activation and connectivity associated with FNR while highlighting the need for more translational research on behavioral and physiological FNR indicators. Future collaborations should focus on designing cross-species paradigms and circuitry-based studies.",
-        "added":  "2026-07-08"
-    },
-    {
-        "key":  "MED:42418582",
-        "source":  "MED",
-        "id":  "42418582",
-        "pmid":  "42418582",
-        "pmcid":  "PMC13344370",
-        "doi":  "10.1126/sciadv.aec8032",
-        "title":  "Parallel anterior cingulate cortex pathways underlie dissociable social and attentional outputs.",
-        "authors":  "Wang F, Chen M, Lyu M, Zhang Y, Sun H, Lu Y, Cui D, Xu W, Lyu Y, Zhai Y, Han J, Li J, Xu H, Wang W, Chen L, Ma X, Li Y.",
-        "lastAuthorAffiliation":  "Department of Psychiatry, The First Affiliated Hospital of Xi\u0027an Jiaotong University, Xi\u0027an 710061, China.",
-        "journal":  "Science advances",
-        "year":  "2026",
-        "pubDate":  "2026-07-08",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13344370",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "social"
-                   ],
-        "keywords":  "",
-        "abstract":  "The neural mechanisms coordinating social behavior and attentional control are often disrupted together in individuals with neuropsychiatric disorders such as autism spectrum disorder (ASD); however, how distinct circuits within a shared brain region separately regulate these functions remains unclear. Here, we identified two functionally distinct subpopulations of glutamatergic neurons in the anterior cingulate cortex (ACC) that project to different downstream targets: the zona incerta (ZI) and the limbic sector of the thalamic reticular nucleus (lTRN). These two ACC subpopulations differentially mediate social interaction and attentional allocation. Deficits in both behaviors were observed in Shank3b mutant ASD model mice. Optogenetic activation of the ACC→ZI circuit rescued social impairments, whereas activation of the ACC→lTRN pathway restored attentional performance. Our findings reveal dissociable ACC subpopulations and their downstream circuits for social and attentional behaviors, providing circuit-level insights that may inform future research on modulating related symptoms in patients with psychiatric disorders.",
         "added":  "2026-07-08"
     },
     {
@@ -1823,6 +1850,33 @@
         "added":  "2026-05-23"
     },
     {
+        "key":  "MED:42140701",
+        "source":  "MED",
+        "id":  "42140701",
+        "pmid":  "42140701",
+        "pmcid":  "PMC13197152",
+        "doi":  "10.1523/eneuro.0020-26.2026",
+        "title":  "Cortex-Wide Neuron Activation after Traumatic Brain Injury in Mice.",
+        "authors":  "Tierno A, Baraban A, Hunt RF.",
+        "lastAuthorAffiliation":  "Department of Anatomy \u0026 Neurobiology, University of California, Irvine, California 92697 robert.hunt@uci.edu.",
+        "journal":  "eNeuro",
+        "year":  "2026",
+        "pubDate":  "2026-05-22",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC13197152",
+        "citedBy":  5,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "peur"
+                   ],
+        "keywords":  "c-fos; Traumatic brain injury; Neocortex; Immediate Early Genes; Neuron Activation",
+        "abstract":  "Following a traumatic brain injury (TBI), the neocortex undergoes time-dependent cellular responses including immediate tissue deformation, enhanced excitability, and elevated expression of immediate early genes. However, the spatial extent of early neuronal activity after a focal injury remains unclear. Here we use targeted recombination in active populations reporter mice of both sexes to identify neurons activated in the acute phase following a controlled cortical impact injury applied to the somatosensory neocortex. We find widespread cell activation across large portions of the cortex that extends beyond the astrocytic and microglial responses marking the injury site. Activated cells are predominantly neurons, and few cells colabel with GFAP or IBA1. Our findings reveal that even focal injury engages cortical circuits across large portions of the injured brain, highlighting the importance of considering cortex-wide neuronal dynamics in the early postinjury period and their potential impact on network excitability, remodeling, and recovery.",
+        "added":  "2026-05-22"
+    },
+    {
         "key":  "PPR:PPR1237374",
         "source":  "PPR",
         "id":  "PPR1237374",
@@ -1878,33 +1932,6 @@
                    ],
         "keywords":  "Trigeminal neuralgia; Anterior cingulate cortex; Orofacial Pain; Trigeminal Nerve Root Compression",
         "abstract":  "Background : Trigeminal neuralgia (TN) is a debilitating orofacial pain disorder characterized by paroxysmal, lancinating pain and prominent affective comorbidities. Increasing evidence suggests that chronic TN involves abnormal plasticity in supraspinal pain circuits. However, the lack of animal models that faithfully recapitulate key clinical features of TN has limited mechanistic investigations of these central processes. Here, building upon our previously established foramen lacerum impingement of the trigeminal nerve root (FLIT) model, we developed an improved glass bead-based version (FLIT-B) that enables reproducible and controlled compression of the trigeminal nerve root and facilitates investigation of supraspinal mechanisms in TN.\nMethods : In the FLIT-B model, calibrated glass beads were implanted through the foramen lacerum to compress the trigeminal nerve root. Behavioral assays were used to assess sensory and affective phenotypes, while histological analyses evaluated trigeminal nerve pathology. To examine supraspinal circuit alterations, neuronal activation in the primary somatosensory barrel field (S1BF), anterior cingulate cortex (ACC), amygdala, and hippocampus was assessed using c-Fos immunostaining. Structural and functional changes in excitatory neurons, particularly in the ACC, were further analyzed using AAV-mediated labeling, in vivo fiber photometry, and two-photon calcium imaging in both sham and FLIT-B mice.\nResults : FLIT-B mice exhibited spontaneous pain-like behaviors, including asymmetric facial grimacing and peri-orbital hair loss associated with excessive grooming, suggesting persistent orofacial discomfort. Histological analyses confirmed consistent trigeminal nerve root demyelination. c-Fos staining and calcium imaging revealed widespread activation of the S1BF, ACC, amygdala, and hippocampus, with the ACC showing the highest degree of activation, particularly in spontaneous activity patterns. Morphological analyses demonstrated significant dendritic remodeling in excitatory neurons of the ACC and S1BF. Chemogenetic inhibition of ACC excitatory neurons significantly alleviated both pain-like and anxiety-like behaviors.\nConclusions : The FLIT-B model provides a reproducible and clinically relevant rodent model of TN by compression of the trigeminal nerve root at an anatomically relevant site. Using this model, we identify ACC-centered structural and functional plasticity as a key supraspinal substrate linking chronic trigeminal pain to affective disturbances.",
-        "added":  "2026-05-22"
-    },
-    {
-        "key":  "MED:42140701",
-        "source":  "MED",
-        "id":  "42140701",
-        "pmid":  "42140701",
-        "pmcid":  "PMC13197152",
-        "doi":  "10.1523/eneuro.0020-26.2026",
-        "title":  "Cortex-Wide Neuron Activation after Traumatic Brain Injury in Mice.",
-        "authors":  "Tierno A, Baraban A, Hunt RF.",
-        "lastAuthorAffiliation":  "Department of Anatomy \u0026 Neurobiology, University of California, Irvine, California 92697 robert.hunt@uci.edu.",
-        "journal":  "eNeuro",
-        "year":  "2026",
-        "pubDate":  "2026-05-22",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13197152",
-        "citedBy":  5,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "peur"
-                   ],
-        "keywords":  "c-fos; Traumatic brain injury; Neocortex; Immediate Early Genes; Neuron Activation",
-        "abstract":  "Following a traumatic brain injury (TBI), the neocortex undergoes time-dependent cellular responses including immediate tissue deformation, enhanced excitability, and elevated expression of immediate early genes. However, the spatial extent of early neuronal activity after a focal injury remains unclear. Here we use targeted recombination in active populations reporter mice of both sexes to identify neurons activated in the acute phase following a controlled cortical impact injury applied to the somatosensory neocortex. We find widespread cell activation across large portions of the cortex that extends beyond the astrocytic and microglial responses marking the injury site. Activated cells are predominantly neurons, and few cells colabel with GFAP or IBA1. Our findings reveal that even focal injury engages cortical circuits across large portions of the injured brain, highlighting the importance of considering cortex-wide neuronal dynamics in the early postinjury period and their potential impact on network excitability, remodeling, and recovery.",
         "added":  "2026-05-22"
     },
     {
@@ -2407,33 +2434,6 @@
         "added":  "2026-04-05"
     },
     {
-        "key":  "MED:41927569",
-        "source":  "MED",
-        "id":  "41927569",
-        "pmid":  "41927569",
-        "pmcid":  "PMC13216533",
-        "doi":  "10.1038/s41467-026-71289-z",
-        "title":  "Descending inhibitory rostral ventromedial medulla neurons cause widespread antinociception and contribute to the pain-inhibits-pain phenomenon.",
-        "authors":  "Ganley RP, Sousa M, Ji G, Ranucci M, Beccarini C, Werder K, Pietrafesa F, d\u0027Aquin S, Akyüz T, Hubli M, Schweinhardt P, Neugebauer V, Hoon MA, Wildner H, Zeilhofer HU.",
-        "lastAuthorAffiliation":  "Institute for Pharmacology and Toxicology, University of Zürich, Zürich, Switzerland. zeilhofer@pharma.uzh.ch.",
-        "journal":  "Nature communications",
-        "year":  "2026",
-        "pubDate":  "2026-04-02",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13216533",
-        "citedBy":  3,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "douleur"
-                   ],
-        "keywords":  "",
-        "abstract":  "Acute painful stimuli applied to one body site reduce pain at other sites. The circuit basis of this \"pain-inhibits-pain\" phenomenon, also known as diffuse noxious inhibitory control (DNIC) in animals or conditioned pain modulation (CPM) in humans, is largely unknown. Using anatomical and optogenetic circuit tracing, we identified a population of descending inhibitory neurons of the rostral ventromedial medulla (RVM) that densely and bilaterally innervate the spinal cord along its rostrocaudal axis. Activating these neurons reduced heat and cold sensitivity widely in healthy mice and caused similarly wide-spread antihyperalgesia in chronic pain models, while their silencing evoked mechanical allodynia and spontaneous pain-like behaviors. Noxious stimuli activated subsets of these neurons in the lateral paragigantocellularis nucleus (LPGi), which inhibited nociception upon chemogenetic reactivation. Spinally projecting inhibitory RVM neurons are hence ideally positioned to function as circuit elements of DNIC and CPM, while their dysfunction may contribute to wide-spread chronic pain syndromes.",
-        "added":  "2026-04-02"
-    },
-    {
         "key":  "MED:41935643",
         "source":  "MED",
         "id":  "41935643",
@@ -2458,6 +2458,33 @@
                    ],
         "keywords":  "Lipopolysaccharide; Inflammation; endotoxemia; Sleep-wake Regulation; Bed Nucleus Of Stria Terminalis; Neuronal Ensembles",
         "abstract":  "Systemic inflammation disrupts sleep-wake homeostasis, leading to excessive sleep and fragmented sleep architecture. The neural substrates that mediate these inflammation-induced sleep alterations remain poorly defined. The bed nucleus of the stria terminalis (BNST), a forebrain region integrating limbic signals, represents a candidate neural substrate linking peripheral inflammation to sleep alterations. We hypothesized that inflammatory signals activate specific BNST neuronal ensembles that mediate inflammation-induced sleep alterations. To test this hypothesis, we examined sleep-wake patterns and brain-wide c-Fos expression in mice following lipopolysaccharide (LPS) administration. LPS treatment significantly reduced wake time, increased non-rapid eye movement (NREM) sleep duration, and enhanced sleep fragmentation. c-Fos mapping revealed robust activation of BNST neurons after LPS challenge. Using targeted recombination in active populations (TRAP2) strategy to label LPS-activated BNST ensembles (BNSTLPS), fiber photometry recordings confirmed that these tagged neurons exhibited increased calcium responses to subsequent LPS exposure. Chemogenetic inhibition or lesioning of BNSTLPS neurons attenuated LPS-induced increase in NREM sleep duration and reduction in wakefulness, and reduced peripheral pro-inflammatory cytokine levels, whereas chemogenetic activation of BNSTLPS neurons under baseline conditions recapitulated these sleep changes without elevating cytokine levels. Methylprednisolone administration suppressed BNST activation and reversed LPS-induced sleep alterations. These findings demonstrate that BNSTLPS neurons not only regulate inflammation-induced NREM sleep increase but also partially modulate peripheral cytokine levels, suggesting BNSTLPS activity as a potential therapeutic target for inflammation-related sleep disorders.",
+        "added":  "2026-04-02"
+    },
+    {
+        "key":  "MED:41927569",
+        "source":  "MED",
+        "id":  "41927569",
+        "pmid":  "41927569",
+        "pmcid":  "PMC13216533",
+        "doi":  "10.1038/s41467-026-71289-z",
+        "title":  "Descending inhibitory rostral ventromedial medulla neurons cause widespread antinociception and contribute to the pain-inhibits-pain phenomenon.",
+        "authors":  "Ganley RP, Sousa M, Ji G, Ranucci M, Beccarini C, Werder K, Pietrafesa F, d\u0027Aquin S, Akyüz T, Hubli M, Schweinhardt P, Neugebauer V, Hoon MA, Wildner H, Zeilhofer HU.",
+        "lastAuthorAffiliation":  "Institute for Pharmacology and Toxicology, University of Zürich, Zürich, Switzerland. zeilhofer@pharma.uzh.ch.",
+        "journal":  "Nature communications",
+        "year":  "2026",
+        "pubDate":  "2026-04-02",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC13216533",
+        "citedBy":  3,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "douleur"
+                   ],
+        "keywords":  "",
+        "abstract":  "Acute painful stimuli applied to one body site reduce pain at other sites. The circuit basis of this \"pain-inhibits-pain\" phenomenon, also known as diffuse noxious inhibitory control (DNIC) in animals or conditioned pain modulation (CPM) in humans, is largely unknown. Using anatomical and optogenetic circuit tracing, we identified a population of descending inhibitory neurons of the rostral ventromedial medulla (RVM) that densely and bilaterally innervate the spinal cord along its rostrocaudal axis. Activating these neurons reduced heat and cold sensitivity widely in healthy mice and caused similarly wide-spread antihyperalgesia in chronic pain models, while their silencing evoked mechanical allodynia and spontaneous pain-like behaviors. Noxious stimuli activated subsets of these neurons in the lateral paragigantocellularis nucleus (LPGi), which inhibited nociception upon chemogenetic reactivation. Spinally projecting inhibitory RVM neurons are hence ideally positioned to function as circuit elements of DNIC and CPM, while their dysfunction may contribute to wide-spread chronic pain syndromes.",
         "added":  "2026-04-02"
     },
     {
@@ -2633,33 +2660,6 @@
         "added":  "2026-03-28"
     },
     {
-        "key":  "PPR:PPR1219077",
-        "source":  "PPR",
-        "id":  "PPR1219077",
-        "pmid":  null,
-        "pmcid":  null,
-        "doi":  "10.64898/2026.03.18.712517",
-        "title":  "Production of mouse ultrasonic vocalizations and distress calls is associated with different patterns of Fos expression in the nucleus retroambiguus",
-        "authors":  "Ziobro P, Zheng D, Rawal A, Zhou Z, Mittal A, Tschida K.",
-        "lastAuthorAffiliation":  "",
-        "journal":  "bioRxiv",
-        "year":  "2026",
-        "pubDate":  "2026-03-19",
-        "isPreprint":  true,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://doi.org/10.64898/2026.03.18.712517",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "peur"
-                   ],
-        "keywords":  "",
-        "abstract":  "Animals produce different vocalization types, which differ in their acoustic features and are produced in different behavioral contexts. How vocalization-related brain circuits are organized to enable the production of different vocalization types remains poorly understood. The nucleus retroambiguus is a hindbrain premotor region that regulates the production of both ultrasonic vocalizations (USVs) and distress calls (squeaks) in adult mice, but whether distinct or overlapping populations of RAm neurons are recruited during the production of these two vocalization types is unknown. In the current study, we used Fos immunohistochemistry to compare the counts and spatial distributions of Fos-positive RAm neurons in males and females that produced USVs and females that produced courtship squeaks. We also combined in vivo activity-dependent (TRAP2) labeling with Fos immunohistochemistry to directly compare Fos expression associated with the production of USVs and courtship squeaks in the same females. Our findings suggest that RAm contains three vocalization-related populations of neurons: squeak-related neurons, USV-related neurons, and shared neurons that are recruited during both vocalization types. These findings refine current models of the premotor control of vocalization and set the stage for future work to explore anatomical and functional heterogeneity within RAm.",
-        "added":  "2026-03-19"
-    },
-    {
         "key":  "MED:41855181",
         "source":  "MED",
         "id":  "41855181",
@@ -2716,6 +2716,33 @@
         "added":  "2026-03-19"
     },
     {
+        "key":  "PPR:PPR1219077",
+        "source":  "PPR",
+        "id":  "PPR1219077",
+        "pmid":  null,
+        "pmcid":  null,
+        "doi":  "10.64898/2026.03.18.712517",
+        "title":  "Production of mouse ultrasonic vocalizations and distress calls is associated with different patterns of Fos expression in the nucleus retroambiguus",
+        "authors":  "Ziobro P, Zheng D, Rawal A, Zhou Z, Mittal A, Tschida K.",
+        "lastAuthorAffiliation":  "",
+        "journal":  "bioRxiv",
+        "year":  "2026",
+        "pubDate":  "2026-03-19",
+        "isPreprint":  true,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://doi.org/10.64898/2026.03.18.712517",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "peur"
+                   ],
+        "keywords":  "",
+        "abstract":  "Animals produce different vocalization types, which differ in their acoustic features and are produced in different behavioral contexts. How vocalization-related brain circuits are organized to enable the production of different vocalization types remains poorly understood. The nucleus retroambiguus is a hindbrain premotor region that regulates the production of both ultrasonic vocalizations (USVs) and distress calls (squeaks) in adult mice, but whether distinct or overlapping populations of RAm neurons are recruited during the production of these two vocalization types is unknown. In the current study, we used Fos immunohistochemistry to compare the counts and spatial distributions of Fos-positive RAm neurons in males and females that produced USVs and females that produced courtship squeaks. We also combined in vivo activity-dependent (TRAP2) labeling with Fos immunohistochemistry to directly compare Fos expression associated with the production of USVs and courtship squeaks in the same females. Our findings suggest that RAm contains three vocalization-related populations of neurons: squeak-related neurons, USV-related neurons, and shared neurons that are recruited during both vocalization types. These findings refine current models of the premotor control of vocalization and set the stage for future work to explore anatomical and functional heterogeneity within RAm.",
+        "added":  "2026-03-19"
+    },
+    {
         "key":  "PPR:PPR1239442",
         "source":  "PPR",
         "id":  "PPR1239442",
@@ -2743,34 +2770,6 @@
         "added":  "2026-03-18"
     },
     {
-        "key":  "MED:41826304",
-        "source":  "MED",
-        "id":  "41826304",
-        "pmid":  "41826304",
-        "pmcid":  "PMC13129105",
-        "doi":  "10.1038/s41467-026-70580-3",
-        "title":  "A corticothalamic circuit modulates pain sensitivity and mediates innate fear-induced analgesia in male mice.",
-        "authors":  "Jia WB, Wang XY, Xia XX, Tang L, Liang YX, Lei XL, Liu XQ, Hu W, Zhang Y.",
-        "lastAuthorAffiliation":  "Department of Neurology, Centre for Leading Medicine and Advanced Technologies of IHM, The First Affiliated Hospital of USTC, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China. yzhang19@ustc.edu.cn.",
-        "journal":  "Nature communications",
-        "year":  "2026",
-        "pubDate":  "2026-03-13",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13129105",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "peur",
-                       "douleur"
-                   ],
-        "keywords":  "",
-        "abstract":  "Fear and pain are two frequently co-occurring states that mammals need to orchestrate to ensure survival. Nevertheless, how the brain dynamically prioritizes between them remains poorly understood. Here, we demonstrate that innate fear suppresses both acute and chronic pain, whereas pain does not reciprocally modulate fear responses in male mice. Using fiber photometry, virus tracing, and electrophysiological approaches, we show that exposure to a fear-inducing odor activates GABAergic neurons in the anterior piriform cortex (APC), which subsequently attenuates pain-associated hyperactivity in the downstream mediodorsal thalamus (MD). Crucially, inhibiting either APCGABA neurons or the APCGABA-MD circuit enhances pain sensitivity and abolishes fear-induced analgesia. Conversely, activation of APCGABA neurons or the APCGABA-MD circuit induces freezing responses and relieves pain, mimicking fear-induced analgesia. These findings unveil a corticothalamic circuit that bidirectionally regulates pain processing and underlies fear-provoked analgesia, offering potential therapeutic avenues for pain management.",
-        "added":  "2026-03-13"
-    },
-    {
         "key":  "MED:41824523",
         "source":  "MED",
         "id":  "41824523",
@@ -2796,6 +2795,34 @@
                    ],
         "keywords":  "Immunohistochemistry; Transcriptome; Engram; Trisynaptic Pathway; Gene Co‐expression Networks",
         "abstract":  "Long-term memory formation transiently activates Ca2+-calmodulin kinase II and atypical protein kinase C isoform iota/lambda, whereas persistent activation of the other atypical PKC, protein kinase M zeta (PKMζ), together with its interacting partner, the scaffolding-protein KIBRA (Wwc1), are necessary for maintaining potentiated synapses and memory. Here, we use immediate-early gene (IEG) Arc activation during active place avoidance memory expression to tag memory-activated neurons with EYFP-ChR2. PKMζ immunohistochemistry identified persistently altered hippocampal somatodendritic domains. EYFP-PKMζ colocalization persistently increases in the hippocampal trisynaptic pathway (dentate gyrus [DG]→CA3→CA1) tracing a 1-month PKMζ engram. DG, CA3, and CA1 transcriptional profiling identifies that memory persistence correlates with upregulated IEGs Arc, Fos, and NPas4 in DG, but not with Prkcz, the PKMζ gene, or most genes known to be crucial for LTP and memory. This rules out strong memory-related transcriptional but not translational regulation or altered stability of such \"shadow proteins\" like PKMζ that, despite being crucial for memory maintenance, evade detection by unbiased transcriptome profiling. In contrast, our method Correlation Signal Co-cluster Reduction (C-SCoRe) incorporates weak linear and non-linear gene correlations and highlights network interaction changes predicting memory, and related IEG and Prkcz/Wwc1 expression. Manifold transcriptional relationships can reveal shadow molecular components of long-term memory.",
+        "added":  "2026-03-13"
+    },
+    {
+        "key":  "MED:41826304",
+        "source":  "MED",
+        "id":  "41826304",
+        "pmid":  "41826304",
+        "pmcid":  "PMC13129105",
+        "doi":  "10.1038/s41467-026-70580-3",
+        "title":  "A corticothalamic circuit modulates pain sensitivity and mediates innate fear-induced analgesia in male mice.",
+        "authors":  "Jia WB, Wang XY, Xia XX, Tang L, Liang YX, Lei XL, Liu XQ, Hu W, Zhang Y.",
+        "lastAuthorAffiliation":  "Department of Neurology, Centre for Leading Medicine and Advanced Technologies of IHM, The First Affiliated Hospital of USTC, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China. yzhang19@ustc.edu.cn.",
+        "journal":  "Nature communications",
+        "year":  "2026",
+        "pubDate":  "2026-03-13",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC13129105",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "peur",
+                       "douleur"
+                   ],
+        "keywords":  "",
+        "abstract":  "Fear and pain are two frequently co-occurring states that mammals need to orchestrate to ensure survival. Nevertheless, how the brain dynamically prioritizes between them remains poorly understood. Here, we demonstrate that innate fear suppresses both acute and chronic pain, whereas pain does not reciprocally modulate fear responses in male mice. Using fiber photometry, virus tracing, and electrophysiological approaches, we show that exposure to a fear-inducing odor activates GABAergic neurons in the anterior piriform cortex (APC), which subsequently attenuates pain-associated hyperactivity in the downstream mediodorsal thalamus (MD). Crucially, inhibiting either APCGABA neurons or the APCGABA-MD circuit enhances pain sensitivity and abolishes fear-induced analgesia. Conversely, activation of APCGABA neurons or the APCGABA-MD circuit induces freezing responses and relieves pain, mimicking fear-induced analgesia. These findings unveil a corticothalamic circuit that bidirectionally regulates pain processing and underlies fear-provoked analgesia, offering potential therapeutic avenues for pain management.",
         "added":  "2026-03-13"
     },
     {
@@ -2828,34 +2855,6 @@
         "added":  "2026-03-05"
     },
     {
-        "key":  "MED:41781625",
-        "source":  "MED",
-        "id":  "41781625",
-        "pmid":  "41781625",
-        "pmcid":  "PMC13050315",
-        "doi":  "10.1038/s41586-026-10327-8",
-        "title":  "Shared neural substrates of prosocial and parenting behaviours.",
-        "authors":  "Sun F, Lim KY, Dang J, Zhang LI, Wu YE, Hong W.",
-        "lastAuthorAffiliation":  "Department of Biological Chemistry, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA. whong@ucla.edu.",
-        "journal":  "Nature",
-        "year":  "2026",
-        "pubDate":  "2026-03-04",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC13050315",
-        "citedBy":  9,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "peur",
-                       "recompense"
-                   ],
-        "keywords":  "",
-        "abstract":  "Humans and other animals can sense the negative states of other individuals and respond with prosocial helping behaviour to improve their conditions1,2. Although prosocial helping behaviour is proposed to have an evolutionary root in caring for vulnerable newborn offspring1,3, whether the neural substrates underlying parenting may contribute to adult-directed helping behaviours remains largely unclear. Here we show that mice with higher levels of parenting show more prosocial allogrooming towards stressed adults. The medial preoptic area (MPOA), a brain area involved in parenting behaviour, bidirectionally regulates allogrooming towards stressed conspecifics. Allogrooming and parenting behaviours recruit a partially overlapping neuronal ensemble in the MPOA, are both controlled by an MPOA-to-ventral tegmental area pathway and are associated with dopamine release in the nucleus accumbens. Using activity-dependent labelling, we demonstrate that MPOA neuronal ensembles engaged during parenting behaviours are functionally required for allogrooming. Conversely, MPOA neurons activated during prosocial behaviour are functionally required for pup grooming. Collectively, these findings uncover a neural circuit mechanism of prosocial helping behaviour and reveal partially shared neural substrates between parenting and helping behaviours, suggesting that the neural systems evolved for offspring care may have provided a scaffold for the emergence of broader prosocial support between adults.",
-        "added":  "2026-03-04"
-    },
-    {
         "key":  "MED:41781500",
         "source":  "MED",
         "id":  "41781500",
@@ -2881,6 +2880,34 @@
                    ],
         "keywords":  "",
         "abstract":  "Chronic pain affects over 20% of the global population, yet frontline treatments remain limited in efficacy and are often hampered by serious side effects. In search of novel and effective neuromodulation alternatives, we discovered that 40 Hz flickering light effectively alleviates inflammatory and neuropathic pain in mice. We identified the retina-central amygdala (CeA) pathway as a critical conduit for the analgesic effects of 40 Hz flickering light. Using circuit-specific manipulations, we demonstrated that activation of the retina-CeA pathway is both sufficient to mimic and necessary to mediate the analgesic outcomes of 40 Hz light stimulation. In terms of mechanism, we found that 40 Hz light flickering significantly increases extracellular adenosine levels in the CeA. Local pharmacological blockade of equilibrative nucleoside transporters prevented this adenosine increase and abolished the analgesic effects of 40 Hz light flickering, whereas focal adenosine infusion phenocopied the light-induced analgesia. Both interventions required A2A receptor signaling to suppress nociceptive responses. Furthermore, we found that hyperalgesia could be destabilized in the CeA and reversed by 40 Hz light stimulation or adenosine infusion, mirroring memory reconsolidation processes and implicating the CeA as a key locus for pain memory erasure. Collectively, our findings demonstrate the multifaceted therapeutic benefits of 40 Hz light flickering as a novel non-invasive approach for pain management and reveal a distinct retina-CeA circuit and adenosine signaling mechanism for control of chronic pain and pain memory.",
+        "added":  "2026-03-04"
+    },
+    {
+        "key":  "MED:41781625",
+        "source":  "MED",
+        "id":  "41781625",
+        "pmid":  "41781625",
+        "pmcid":  "PMC13050315",
+        "doi":  "10.1038/s41586-026-10327-8",
+        "title":  "Shared neural substrates of prosocial and parenting behaviours.",
+        "authors":  "Sun F, Lim KY, Dang J, Zhang LI, Wu YE, Hong W.",
+        "lastAuthorAffiliation":  "Department of Biological Chemistry, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, CA, USA. whong@ucla.edu.",
+        "journal":  "Nature",
+        "year":  "2026",
+        "pubDate":  "2026-03-04",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC13050315",
+        "citedBy":  9,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "peur",
+                       "recompense"
+                   ],
+        "keywords":  "",
+        "abstract":  "Humans and other animals can sense the negative states of other individuals and respond with prosocial helping behaviour to improve their conditions1,2. Although prosocial helping behaviour is proposed to have an evolutionary root in caring for vulnerable newborn offspring1,3, whether the neural substrates underlying parenting may contribute to adult-directed helping behaviours remains largely unclear. Here we show that mice with higher levels of parenting show more prosocial allogrooming towards stressed adults. The medial preoptic area (MPOA), a brain area involved in parenting behaviour, bidirectionally regulates allogrooming towards stressed conspecifics. Allogrooming and parenting behaviours recruit a partially overlapping neuronal ensemble in the MPOA, are both controlled by an MPOA-to-ventral tegmental area pathway and are associated with dopamine release in the nucleus accumbens. Using activity-dependent labelling, we demonstrate that MPOA neuronal ensembles engaged during parenting behaviours are functionally required for allogrooming. Conversely, MPOA neurons activated during prosocial behaviour are functionally required for pup grooming. Collectively, these findings uncover a neural circuit mechanism of prosocial helping behaviour and reveal partially shared neural substrates between parenting and helping behaviours, suggesting that the neural systems evolved for offspring care may have provided a scaffold for the emergence of broader prosocial support between adults.",
         "added":  "2026-03-04"
     },
     {
@@ -3107,6 +3134,34 @@
         "added":  "2026-01-22"
     },
     {
+        "key":  "MED:41559779",
+        "source":  "MED",
+        "id":  "41559779",
+        "pmid":  "41559779",
+        "pmcid":  "PMC12829269",
+        "doi":  "10.1186/s12974-025-03685-z",
+        "title":  "Compromised hepatic bilirubin clearance drives depressive symptoms via regulating microglial engulfment of dendritic spines.",
+        "authors":  "Sun S, Li M, Ma J, He K, Wang L, Li C, Liu X, Zhang S, Yin T, Yang M, Yang X, Zhang J, Xu C, Li Z, Wang S, Zhu H.",
+        "lastAuthorAffiliation":  "Department of Pain and Anesthesiology, The First Affiliated Hospital of USTC, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, Anhui, 230001, China. zhuhongrui@mail.ustc.edu.cn.",
+        "journal":  "Journal of neuroinflammation",
+        "year":  "2026",
+        "pubDate":  "2026-01-20",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC12829269",
+        "citedBy":  3,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "peur",
+                       "methode"
+                   ],
+        "keywords":  "Depression; Bilirubin; Microglia; neuroinflammation; Trpm2; Pause-release; Liver-brain Axis",
+        "abstract":  "Background : Major depressive disorder (MDD) remains a debilitating global health issue with limited treatment efficacy. Liver qi stagnation (or called liver depression) has been associated with MDD, but the underlying mechanisms are poorly understood. This study investigates whether impaired hepatic function contributes to depressive symptomatology.\nMethods : Using retrospective clinical data, chronic unpredictable stress (CUMS) models, orthotopic liver transplantation, and microglia-specific genetic tools (including TRPM2 and SYK conditional knockouts), we combined behavioral assays, multi-omics, electrophysiology, and optogenetics to explore the liver-brain axis in depression.\nResults : Compromised hepatic bilirubin clearance in depressive subjects drives depressive symptoms by enhancing microglial engulfment of dendritic spines in the anterior cingulate cortex (ACC). Clinical evidence highly reveals a correlation between hyperbilirubinemia and MDD severity, mirrored in chronic stress mouse models. Liver transplantation from stressed to non-stressed mice impaired bilirubin clearance and induced depressive behaviors, accompanied by ACC glutamatergic neuronal hypoactivity (ACCGlu) and microglial overactivation. Conversely, transplanting healthy livers into stressed mice alleviated these symptoms. Mechanistically, hyperbilirubinemia activates the bilirubin-TRPM2-SYK axis in microglia, promoting excessive spine pruning and synaptic loss in ACCGlu by employing transcriptional pause-release mechanisms to prioritize protein synthesis of pro-phagocytosis machines. Pharmacological inhibition or genetic ablation of microglial TRPM2 rescues spine density and depressive behaviors. And the maladaptation of ACCGlu neurons in hyperbilirubinemic mice was reversible by TRPM2 blockade, either.\nConclusion : Our results reveal a novel liver-brain pathway whereby impaired bilirubin clearance drives depression via microglial synaptic pruning. Targeting microglial TRPM2 offers a promising therapeutic strategy for MDD.",
+        "added":  "2026-01-20"
+    },
+    {
         "key":  "MED:41557596",
         "source":  "MED",
         "id":  "41557596",
@@ -3133,34 +3188,6 @@
                    ],
         "keywords":  "",
         "abstract":  "Infantile amnesia, the inability to recall episodic memories formed during early childhood, is a hallmark of postnatal brain development. Yet the underlying mechanisms remain poorly understood. This work aimed to gain a better mechanistic understanding of infantile amnesia. Microglia, specialized macrophages of the central nervous system, are known to play an important role in synaptic refinement during postnatal development and have recently been implicated in memory-related functions. Using mouse models, we identified microglia as key regulators of memory accessibility in infancy. We profiled dynamic changes in microglial morphology across the postnatal window that paralleled the onset of infantile forgetting. We found that pharmacological inhibition of microglial activity during a specific postnatal window prevents infantile amnesia for a contextual fear memory, implicating microglia as active modulators of infant memory persistence. Using activity-dependent tagging of infant encoded engram cells, we demonstrated that microglial inhibition alters engram size and engram reactivation in the amygdala and results in changes in microglia-engram cell interactions. Furthermore, we characterized a relationship between microglial dysfunction and the lack of infantile amnesia in maternal immune activation offspring. Together, these findings reveal a novel role for microglia in regulating infant memory retrieval in mice and suggest that microglial dysfunction may contribute to altered memory trajectories in neurodevelopmental disorders.",
-        "added":  "2026-01-20"
-    },
-    {
-        "key":  "MED:41559779",
-        "source":  "MED",
-        "id":  "41559779",
-        "pmid":  "41559779",
-        "pmcid":  "PMC12829269",
-        "doi":  "10.1186/s12974-025-03685-z",
-        "title":  "Compromised hepatic bilirubin clearance drives depressive symptoms via regulating microglial engulfment of dendritic spines.",
-        "authors":  "Sun S, Li M, Ma J, He K, Wang L, Li C, Liu X, Zhang S, Yin T, Yang M, Yang X, Zhang J, Xu C, Li Z, Wang S, Zhu H.",
-        "lastAuthorAffiliation":  "Department of Pain and Anesthesiology, The First Affiliated Hospital of USTC, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, Anhui, 230001, China. zhuhongrui@mail.ustc.edu.cn.",
-        "journal":  "Journal of neuroinflammation",
-        "year":  "2026",
-        "pubDate":  "2026-01-20",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC12829269",
-        "citedBy":  3,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "peur",
-                       "methode"
-                   ],
-        "keywords":  "Depression; Bilirubin; Microglia; neuroinflammation; Trpm2; Pause-release; Liver-brain Axis",
-        "abstract":  "Background : Major depressive disorder (MDD) remains a debilitating global health issue with limited treatment efficacy. Liver qi stagnation (or called liver depression) has been associated with MDD, but the underlying mechanisms are poorly understood. This study investigates whether impaired hepatic function contributes to depressive symptomatology.\nMethods : Using retrospective clinical data, chronic unpredictable stress (CUMS) models, orthotopic liver transplantation, and microglia-specific genetic tools (including TRPM2 and SYK conditional knockouts), we combined behavioral assays, multi-omics, electrophysiology, and optogenetics to explore the liver-brain axis in depression.\nResults : Compromised hepatic bilirubin clearance in depressive subjects drives depressive symptoms by enhancing microglial engulfment of dendritic spines in the anterior cingulate cortex (ACC). Clinical evidence highly reveals a correlation between hyperbilirubinemia and MDD severity, mirrored in chronic stress mouse models. Liver transplantation from stressed to non-stressed mice impaired bilirubin clearance and induced depressive behaviors, accompanied by ACC glutamatergic neuronal hypoactivity (ACCGlu) and microglial overactivation. Conversely, transplanting healthy livers into stressed mice alleviated these symptoms. Mechanistically, hyperbilirubinemia activates the bilirubin-TRPM2-SYK axis in microglia, promoting excessive spine pruning and synaptic loss in ACCGlu by employing transcriptional pause-release mechanisms to prioritize protein synthesis of pro-phagocytosis machines. Pharmacological inhibition or genetic ablation of microglial TRPM2 rescues spine density and depressive behaviors. And the maladaptation of ACCGlu neurons in hyperbilirubinemic mice was reversible by TRPM2 blockade, either.\nConclusion : Our results reveal a novel liver-brain pathway whereby impaired bilirubin clearance drives depression via microglial synaptic pruning. Targeting microglial TRPM2 offers a promising therapeutic strategy for MDD.",
         "added":  "2026-01-20"
     },
     {
@@ -3393,6 +3420,33 @@
         "added":  "2025-12-10"
     },
     {
+        "key":  "PMC:PMC12416199",
+        "source":  "PMC",
+        "id":  "PMC12416199",
+        "pmid":  null,
+        "pmcid":  "PMC12416199",
+        "doi":  null,
+        "title":  "Abstract",
+        "authors":  null,
+        "lastAuthorAffiliation":  "",
+        "journal":  "ASN neuro",
+        "year":  null,
+        "pubDate":  "2025-12-05",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12416199/?tool=EBI",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "cocaine_txt"
+                   ],
+        "keywords":  "",
+        "abstract":  "",
+        "added":  "2025-12-05"
+    },
+    {
         "key":  "MED:41425814",
         "source":  "MED",
         "id":  "41425814",
@@ -3419,33 +3473,6 @@
                    ],
         "keywords":  "Depression; Anxiety; Fear; Neural Circuit; Rapid Eye Movement Sleep",
         "abstract":  "Mammalian sleep consists of non-rapid eye movement sleep (NREMS) and rapid eye movement sleep (REMS), accounting for approximately 75% and 25% of total sleep, respectively. REMS is characterized by low-amplitude and high-frequency theta oscillations in the brain, muscle atonia, intermittent muscle twitches, rapid eye movements, and rapid breathing. Although relative brief in duration, REMS is evolutionarily conserved across species. Notably, REMS plays a critical role in emotion regulation and its dysregulation has been closely associated with neuropsychiatric disorders such as post-traumatic stress disorder (PTSD) and depression. However, the precise neural mechanisms that initiate and terminate REMS, as well as the exact pathophysiological relationships between REMS and psychiatric conditions, remain poorly understood. In recent years, research on the circuitry and functional roles of REMS has advanced considerably, with growing evidence implicating several cortical and brainstem regions in its regulation. Here, we review the mechanisms of mammalian REMS in terms of brain anatomy and neural circuits, which constitute highly distributed networks spanning the cortex, brain stem, hypothalamus, and other regions. We also summarize the role of REMS in negative emotion processing. Finally, we propose key open questions that need to be addressed in future studies.",
-        "added":  "2025-12-05"
-    },
-    {
-        "key":  "PMC:PMC12416199",
-        "source":  "PMC",
-        "id":  "PMC12416199",
-        "pmid":  null,
-        "pmcid":  "PMC12416199",
-        "doi":  null,
-        "title":  "Abstract",
-        "authors":  null,
-        "lastAuthorAffiliation":  "",
-        "journal":  "ASN neuro",
-        "year":  null,
-        "pubDate":  "2025-12-05",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12416199/?tool=EBI",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "cocaine_txt"
-                   ],
-        "keywords":  "",
-        "abstract":  "",
         "added":  "2025-12-05"
     },
     {
@@ -3566,34 +3593,6 @@
         "added":  "2025-11-21"
     },
     {
-        "key":  "MED:41272281",
-        "source":  "MED",
-        "id":  "41272281",
-        "pmid":  "41272281",
-        "pmcid":  "PMC12639042",
-        "doi":  "10.1038/s42003-025-09204-3",
-        "title":  "The anterior paraventricular thalamus counteracts fear expression during retrieval through both amygdala and subiculum circuits.",
-        "authors":  "Chen J, Chen T, Zhu X, Dai X, Fang Z, Sun Y, Zhao Q, Zheng B, Xu S, Wang Y, Hu W, Chen Z, Zheng Y.",
-        "lastAuthorAffiliation":  "Zhejiang Key Laboratory of Neuropsychopharmacology, School of Pharmaceutical Sciences, The First Affiliated Hospital of Zhejiang Chinese Medical University, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China. yanrong_zh@zju.edu.cn.",
-        "journal":  "Communications biology",
-        "year":  "2025",
-        "pubDate":  "2025-11-21",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC12639042",
-        "citedBy":  3,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "cognition",
-                       "peur"
-                   ],
-        "keywords":  "",
-        "abstract":  "During fear memory recall, the concurrent suppression of passive freezing and promotion of active coping behaviors represents a crucial survival strategy, yet its neural basis remains unclear. Employing activity-dependent neuronal mapping, we identified consistent activation in the anterior paraventricular thalamus (PVA) during recall across retrieval timepoints. Manipulation of PVA glutamatergic neurons during recall bidirectionally modulated fear responses, exhibiting an effect opposite to that of the posterior paraventricular thalamus. Distinct PVA subpopulations project to the basolateral amygdala (BLA) and ventral subiculum (vSub). Projection-specific activation of either pathway recapitulated the PVA-mediated suppression of fear. However, an alternative platform-searching test revealed the functional divergence of these two circuits. The PVA-vSub circuit promoted exploratory behaviors during recall, whereas the PVA-BLA pathway was involved in memory retrieval. Collectively, PVA serves as a key hub in defensive strategy selection during fear memory recall, coordinating fear suppression and active exploration through parallel downstream circuits.",
-        "added":  "2025-11-21"
-    },
-    {
         "key":  "MED:42368675",
         "source":  "MED",
         "id":  "42368675",
@@ -3621,6 +3620,34 @@
                    ],
         "keywords":  "Cocaine; Sucrose; Neuronal Ensembles; Rnasequencing",
         "abstract":  "Recurrent cocaine seeking is a hallmark of cocaine use disorder. To develop therapeutic targets, it is critical to understand the neurobiological changes specific to cocaine-seeking in context with the seeking of non-drug rewards, e.g., sucrose. The nucleus accumbens (NAc) and medial prefrontal cortex (mPFC) are known regions associated with cocaineand sucrose-seeking ensembles, i.e., a sparse population of co-activated neurons linked with behavior. Within ensembles, transcriptomic alterations in the NAc and mPFC underlie the learning and recall of cocaine- and sucrose-seeking behavior. However, the transcriptomics exclusively driving cocaine seeking independent from sucrose seeking have not yet been defined using a within-subject approach. Using Ai14:cFos-TRAP2 transgenic mice in a dual cocaine and sucrose self-administration model, we fluorescently sorted and characterized the transcriptomes defining cocaine-seeking in reference to the sucrose-seeking ensemble, overlapping ensemble in between cocaine and sucrose-seeking, and the non-ensemble population. Our data suggests there are robust transcriptomic changes linked with cocaine-seeking that differ from sucrose-seeking ensembles and the non-ensemble population which could guide future studies aimed to detangle cocaine-seeking behavior without altering non-drug reward seeking.",
+        "added":  "2025-11-21"
+    },
+    {
+        "key":  "MED:41272281",
+        "source":  "MED",
+        "id":  "41272281",
+        "pmid":  "41272281",
+        "pmcid":  "PMC12639042",
+        "doi":  "10.1038/s42003-025-09204-3",
+        "title":  "The anterior paraventricular thalamus counteracts fear expression during retrieval through both amygdala and subiculum circuits.",
+        "authors":  "Chen J, Chen T, Zhu X, Dai X, Fang Z, Sun Y, Zhao Q, Zheng B, Xu S, Wang Y, Hu W, Chen Z, Zheng Y.",
+        "lastAuthorAffiliation":  "Zhejiang Key Laboratory of Neuropsychopharmacology, School of Pharmaceutical Sciences, The First Affiliated Hospital of Zhejiang Chinese Medical University, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China. yanrong_zh@zju.edu.cn.",
+        "journal":  "Communications biology",
+        "year":  "2025",
+        "pubDate":  "2025-11-21",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC12639042",
+        "citedBy":  3,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "cognition",
+                       "peur"
+                   ],
+        "keywords":  "",
+        "abstract":  "During fear memory recall, the concurrent suppression of passive freezing and promotion of active coping behaviors represents a crucial survival strategy, yet its neural basis remains unclear. Employing activity-dependent neuronal mapping, we identified consistent activation in the anterior paraventricular thalamus (PVA) during recall across retrieval timepoints. Manipulation of PVA glutamatergic neurons during recall bidirectionally modulated fear responses, exhibiting an effect opposite to that of the posterior paraventricular thalamus. Distinct PVA subpopulations project to the basolateral amygdala (BLA) and ventral subiculum (vSub). Projection-specific activation of either pathway recapitulated the PVA-mediated suppression of fear. However, an alternative platform-searching test revealed the functional divergence of these two circuits. The PVA-vSub circuit promoted exploratory behaviors during recall, whereas the PVA-BLA pathway was involved in memory retrieval. Collectively, PVA serves as a key hub in defensive strategy selection during fear memory recall, coordinating fear suppression and active exploration through parallel downstream circuits.",
         "added":  "2025-11-21"
     },
     {
@@ -4119,7 +4146,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC12462573",
-        "citedBy":  3,
+        "citedBy":  5,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -4159,33 +4186,6 @@
         "added":  "2025-09-24"
     },
     {
-        "key":  "MED:41064232",
-        "source":  "MED",
-        "id":  "41064232",
-        "pmid":  "41064232",
-        "pmcid":  "PMC12500684",
-        "doi":  "10.3389/fnins.2025.1671495",
-        "title":  "Probing the roles of developmentally active neurons, in early-life adversity induced disruptions of adult behaviors.",
-        "authors":  "Weber R, Mortazavi A, Baram TZ, Floriou-Servou A.",
-        "lastAuthorAffiliation":  "Department of Anatomy and Neurobiology, University of California, Irvine, Irvine, CA, United States.",
-        "journal":  "Frontiers in neuroscience",
-        "year":  "2025",
-        "pubDate":  "2025-09-23",
-        "isPreprint":  false,
-        "isReview":  true,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC12500684",
-        "citedBy":  2,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "cognition"
-                   ],
-        "keywords":  "Trap; epigenomics; Immediate Early Genes; Transcriptomics; Early Life Adversity; Genetic Tagging",
-        "abstract":  "Early life adversity (ELA) is associated with subsequent mental health problems, and animal studies provide evidence for a causal role of ELA in the risk for mental illness, including persistent brain changes at molecular, cellular, network and functional levels. As enduring changes in cell function depend on orchestrated expression of genes, a robust body of research has focused on identifying the specific epigenetic and transcriptional programs through which ELA might induce brain changes. These studies have highlighted that the effects of ELA vary by brain region, cell-types and sex. Yet, while major advances were made in the past decade, the precise mechanisms through which ELA shapes the maturation and function of brain cells and their incorporation into circuits remain incompletely understood. Here, we discuss human and animal studies that focus on ELA-induced changes of the epigenome and transcriptome and explore recent technological advances that allow visualization and manipulation of neurons activated during ELA, at later stages of life. One such technology, Targeted Recombination in Active Populations (TRAP), enables precise and permanent genetic access to cells activated during specific sensitive developmental periods. Coupled with the appropriate tools, TRAP can be used to identify cellular transcriptional programs that are altered by the ELA experience in specific cell types and circuits, impacting cognitive and emotional brain functions enduringly. Understanding how ELA changes gene expression, circuit integration and function of neurons that are engaged by ELA will advance our understanding of the mechanisms employed by ELA to heighten the risk for mental illness later in life.",
-        "added":  "2025-09-23"
-    },
-    {
         "key":  "MED:41497365",
         "source":  "MED",
         "id":  "41497365",
@@ -4211,6 +4211,33 @@
                    ],
         "keywords":  "Dopamine; Heterogeneity; Opioids; Vta; Accumbens",
         "abstract":  "Opioids have strong addictive and rewarding effects, largely attributed to their interaction with the dopamine (DA) system. Within the ventral tegmental area (VTA), opioids increase DA neural activity by disinhibiting-or decreasing the tonic inhibition of-DA neurons. This disinhibition results in an increase in DA in the nucleus accumbens, which has been widely implicated in addiction. With recent developments suggesting rich VTA DA neuron heterogeneity, a key question is whether opioid exposure activates distinct DA neuron subsets. Here, we address (i) whether this activation is uniformly distributed across the midbrain or, alternatively, is enriched in specific anatomically restricted DA populations, and (ii) the specificity of projections of activated DA neurons, giving insight into the circuitry receiving DA following opioid administration. Using intersectional cFos-based labeling, we find that captured cells are biased towards the VTA over the substantia nigra pars compacta (SNc), specifically towards the Aldh1a1-rich paranigral region. We also find that the projection pattern of labeled cells is focused on the dorsomedial shell of the nucleus accumbens compared to the ventromedial shell, core, lateral shell, or dorsal striatum. Projections are also observed in the prefrontal cortex, olfactory tubercle, and basolateral amygdala. Our findings of pathway-specific opioid-induced recruitment of DA neurons provide potential for selective targeting of DA sub-circuits to decrease the addictive nature of opioids without disrupting overall DA function.",
+        "added":  "2025-09-23"
+    },
+    {
+        "key":  "MED:41064232",
+        "source":  "MED",
+        "id":  "41064232",
+        "pmid":  "41064232",
+        "pmcid":  "PMC12500684",
+        "doi":  "10.3389/fnins.2025.1671495",
+        "title":  "Probing the roles of developmentally active neurons, in early-life adversity induced disruptions of adult behaviors.",
+        "authors":  "Weber R, Mortazavi A, Baram TZ, Floriou-Servou A.",
+        "lastAuthorAffiliation":  "Department of Anatomy and Neurobiology, University of California, Irvine, Irvine, CA, United States.",
+        "journal":  "Frontiers in neuroscience",
+        "year":  "2025",
+        "pubDate":  "2025-09-23",
+        "isPreprint":  false,
+        "isReview":  true,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC12500684",
+        "citedBy":  2,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "cognition"
+                   ],
+        "keywords":  "Trap; epigenomics; Immediate Early Genes; Transcriptomics; Early Life Adversity; Genetic Tagging",
+        "abstract":  "Early life adversity (ELA) is associated with subsequent mental health problems, and animal studies provide evidence for a causal role of ELA in the risk for mental illness, including persistent brain changes at molecular, cellular, network and functional levels. As enduring changes in cell function depend on orchestrated expression of genes, a robust body of research has focused on identifying the specific epigenetic and transcriptional programs through which ELA might induce brain changes. These studies have highlighted that the effects of ELA vary by brain region, cell-types and sex. Yet, while major advances were made in the past decade, the precise mechanisms through which ELA shapes the maturation and function of brain cells and their incorporation into circuits remain incompletely understood. Here, we discuss human and animal studies that focus on ELA-induced changes of the epigenome and transcriptome and explore recent technological advances that allow visualization and manipulation of neurons activated during ELA, at later stages of life. One such technology, Targeted Recombination in Active Populations (TRAP), enables precise and permanent genetic access to cells activated during specific sensitive developmental periods. Coupled with the appropriate tools, TRAP can be used to identify cellular transcriptional programs that are altered by the ELA experience in specific cell types and circuits, impacting cognitive and emotional brain functions enduringly. Understanding how ELA changes gene expression, circuit integration and function of neurons that are engaged by ELA will advance our understanding of the mechanisms employed by ELA to heighten the risk for mental illness later in life.",
         "added":  "2025-09-23"
     },
     {
@@ -4438,6 +4465,33 @@
         "added":  "2025-09-03"
     },
     {
+        "key":  "MED:40864153",
+        "source":  "MED",
+        "id":  "40864153",
+        "pmid":  "40864153",
+        "pmcid":  "PMC12387755",
+        "doi":  "10.7554/elife.101428",
+        "title":  "Cellular and circuit features distinguish mouse dentate gyrus semilunar granule cells and granule cells activated during contextual memory formation.",
+        "authors":  "Dovek L, Ahmadi M, Marrero K, Zagha E, Santhakumar V.",
+        "lastAuthorAffiliation":  "Biomedical Sciences Graduate Program,University of California Riverside, Riverside, United States.",
+        "journal":  "eLife",
+        "year":  "2025",
+        "pubDate":  "2025-08-27",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC12387755",
+        "citedBy":  13,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "cognition"
+                   ],
+        "keywords":  "Memory; Hippocampus; Mouse; Inhibition; Neuroscience; Circuit; Engram; Semilunar Granule Cell",
+        "abstract":  "The dentate gyrus is critical for spatial memory formation and shows task-related activation of cellular ensembles considered as memory engrams. Semilunar granule cells (SGCs), a sparse dentate projection neuron subtype, were reported to be enriched among behaviorally activated neurons. By examining SGCs and granule cells (GCs) labeled during contextual memory formation in TRAP2 mice, we empirically tested competing hypotheses for GC and SGC recruitment into memory ensembles. Consistent with more excitable neurons being recruited into memory ensembles, SGCs showed greater sustained firing than GCs. Additionally, labeled SGCs showed less adapting firing than unlabeled SGCs. The lack of glutamatergic connections between behaviorally labeled SGCs and GCs in our recordings is inconsistent with SGC-driven local circuit feedforward excitation underlying ensemble recruitment. Moreover, there was little evidence for individual SGCs or labeled neuronal ensembles supporting lateral inhibition of unlabeled neurons. Instead, labeled GCs and SGCs received more spontaneous excitatory synaptic inputs than their unlabeled counterparts. Labeled neuronal pairs received more temporally correlated spontaneous excitatory synaptic inputs than labeled-unlabeled neuronal pairs. These findings challenge the proposal that SGCs drive dentate GC ensemble refinement, while supporting a role for intrinsic excitability and correlated inputs in preferential SGC recruitment to contextual memory engrams.",
+        "added":  "2025-08-27"
+    },
+    {
         "key":  "MED:40866707",
         "source":  "MED",
         "id":  "40866707",
@@ -4464,33 +4518,6 @@
         "keywords":  "",
         "abstract":  "The medial prefrontal cortex (MPF) regulates autonomic and neuroendocrine responses to stress1,2 and coordinates goal-directed behaviours such as attention, decision-making and social interactions3-8. However, the underlying mechanisms remain unclear due to incomplete circuit-level MPF characterization7. Here, using integrated neuroanatomical, physiological and behavioural approaches, we construct a comprehensive wiring diagram of the MPF, focused on the dorsal peduncular area (DP)-a poorly understood prefrontal area. We identify its deep (DPd) and superficial (DPs) layers, along with the infralimbic area, as major components of the visceromotor cortex that directly project to hypothalamic and brainstem structures to govern neuroendocrine, sympathetic and parasympathetic output. Notably, the DP functions as a network hub integrating diverse cortical inputs and modulating goal-directed behaviour through a largely unidirectional cortical information flow. On the basis of the mesoscale MPF connectome, we propose a unified network model in which distinct MPF areas orchestrate physiological and behavioural responses to internal and external stimuli.",
         "added":  "2026-12-19"
-    },
-    {
-        "key":  "MED:40864153",
-        "source":  "MED",
-        "id":  "40864153",
-        "pmid":  "40864153",
-        "pmcid":  "PMC12387755",
-        "doi":  "10.7554/elife.101428",
-        "title":  "Cellular and circuit features distinguish mouse dentate gyrus semilunar granule cells and granule cells activated during contextual memory formation.",
-        "authors":  "Dovek L, Ahmadi M, Marrero K, Zagha E, Santhakumar V.",
-        "lastAuthorAffiliation":  "Biomedical Sciences Graduate Program,University of California Riverside, Riverside, United States.",
-        "journal":  "eLife",
-        "year":  "2025",
-        "pubDate":  "2025-08-27",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC12387755",
-        "citedBy":  13,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "cognition"
-                   ],
-        "keywords":  "Memory; Hippocampus; Mouse; Inhibition; Neuroscience; Circuit; Engram; Semilunar Granule Cell",
-        "abstract":  "The dentate gyrus is critical for spatial memory formation and shows task-related activation of cellular ensembles considered as memory engrams. Semilunar granule cells (SGCs), a sparse dentate projection neuron subtype, were reported to be enriched among behaviorally activated neurons. By examining SGCs and granule cells (GCs) labeled during contextual memory formation in TRAP2 mice, we empirically tested competing hypotheses for GC and SGC recruitment into memory ensembles. Consistent with more excitable neurons being recruited into memory ensembles, SGCs showed greater sustained firing than GCs. Additionally, labeled SGCs showed less adapting firing than unlabeled SGCs. The lack of glutamatergic connections between behaviorally labeled SGCs and GCs in our recordings is inconsistent with SGC-driven local circuit feedforward excitation underlying ensemble recruitment. Moreover, there was little evidence for individual SGCs or labeled neuronal ensembles supporting lateral inhibition of unlabeled neurons. Instead, labeled GCs and SGCs received more spontaneous excitatory synaptic inputs than their unlabeled counterparts. Labeled neuronal pairs received more temporally correlated spontaneous excitatory synaptic inputs than labeled-unlabeled neuronal pairs. These findings challenge the proposal that SGCs drive dentate GC ensemble refinement, while supporting a role for intrinsic excitability and correlated inputs in preferential SGC recruitment to contextual memory engrams.",
-        "added":  "2025-08-27"
     },
     {
         "key":  "MED:40849423",
@@ -4579,33 +4606,6 @@
         "added":  "2025-08-14"
     },
     {
-        "key":  "PPR:PPR1068877",
-        "source":  "PPR",
-        "id":  "PPR1068877",
-        "pmid":  null,
-        "pmcid":  null,
-        "doi":  "10.1101/2025.08.12.670009",
-        "title":  "BIOPHYSICAL MECHANISMS UNDERLYING THE GENERATION AND MAINTENANCE OF RULE-LEARNING ENGRAM",
-        "authors":  "Kundu S, keren D, Zidan S, Kumar A, Schiller J, Barkai E.",
-        "lastAuthorAffiliation":  "",
-        "journal":  "bioRxiv",
-        "year":  "2025",
-        "pubDate":  "2025-08-13",
-        "isPreprint":  true,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://doi.org/10.1101/2025.08.12.670009",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "cognition"
-                   ],
-        "keywords":  "",
-        "abstract":  "ABSTRACT : Training rodents in a particularly difficult olfactory-discrimination task results with acquisition of high skill to perform the task superbly, termed ‘rule-learning’. We show that rule-learning occurs abruptly, in a “light bulb moment”. Using whole-cell patch-clamp recordings in the piriform cortex of Fos2A-iCreER/TRAP2 mice, we targeted activated neurons, expressing immediate early genes (IEG). From the onset of training, IEG-positive neurons from trained animals display enhanced intrinsic excitability. Subsequently, synaptic excitation and inhibition is enhanced in these neurons, in a coordinated, cell-wide process. In parallel, the density of IEG-expressing neurons sharply declines. Double labeling with TRAP and c-Fos reveals that nearly two-thirds of the rule-memory engram neurons were engaged from the beginning of training. Silencing TRAP-expressing neurons using DREADDs leads to a complete loss of rule memory. We propose that rule learning occurs at a discrete moment, and is developed through a gradual process that stabilizes the memory of the rule.",
-        "added":  "2025-08-13"
-    },
-    {
         "key":  "MED:40801458",
         "source":  "MED",
         "id":  "40801458",
@@ -4632,6 +4632,33 @@
                    ],
         "keywords":  "Anesthesia; Fear Memory; Central Amygdala; Paraventricular Thalamus; Insulin‐like Growth Factor‐binding Protein 2",
         "abstract":  "Repeated neonatal general anesthesia results in long-term cognitive dysfunction; however, the underlying mechanisms remain unclear. This study finds that repeated neonatal anesthesia impaired fear memory in adolescent mice of both sexes, along with hypoactivated glutamatergic neurons in the paraventricular thalamus (PVT). Optogenetic activation of PVT glutamatergic neurons rescued fear memory deficits in anesthesia-treated mice, whereas optogenetic inhibition of these neurons recapitulated memory deficits in control mice. Specifically, repeated neonatal anesthesia reduced insulin-like growth factor-binding protein 2 (Igbp2) expression and dendritic spine density in PVT glutamatergic neurons in both males and females. Selectively manipulating PVT glutamatergic Igfbp2 mediated anesthesia-induced fear memory deficits through modulating neuron excitability and spine density. Notably, optogenetic activation or restoring Igfbp2 expression in glutamatergic projections from the PVT to the central amygdala (CeA) blocked anesthesia-induced memory impairment, whereas optogenetic inhibition or knocking down of Igfbp2 expression in these projections is sufficient to engender similar memory impairment in control mice. The findings demonstrate that Igfbp2 in glutamatergic neurons in the PVT afferents to the CeA mediates fear memory deficits caused by repeated neonatal anesthesia in mice of both sexes, highlighting Igfbp2 as a potential therapeutic target for repeated anesthesia-induced cognitive impairment.",
+        "added":  "2025-08-13"
+    },
+    {
+        "key":  "PPR:PPR1068877",
+        "source":  "PPR",
+        "id":  "PPR1068877",
+        "pmid":  null,
+        "pmcid":  null,
+        "doi":  "10.1101/2025.08.12.670009",
+        "title":  "BIOPHYSICAL MECHANISMS UNDERLYING THE GENERATION AND MAINTENANCE OF RULE-LEARNING ENGRAM",
+        "authors":  "Kundu S, keren D, Zidan S, Kumar A, Schiller J, Barkai E.",
+        "lastAuthorAffiliation":  "",
+        "journal":  "bioRxiv",
+        "year":  "2025",
+        "pubDate":  "2025-08-13",
+        "isPreprint":  true,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://doi.org/10.1101/2025.08.12.670009",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "cognition"
+                   ],
+        "keywords":  "",
+        "abstract":  "ABSTRACT : Training rodents in a particularly difficult olfactory-discrimination task results with acquisition of high skill to perform the task superbly, termed ‘rule-learning’. We show that rule-learning occurs abruptly, in a “light bulb moment”. Using whole-cell patch-clamp recordings in the piriform cortex of Fos2A-iCreER/TRAP2 mice, we targeted activated neurons, expressing immediate early genes (IEG). From the onset of training, IEG-positive neurons from trained animals display enhanced intrinsic excitability. Subsequently, synaptic excitation and inhibition is enhanced in these neurons, in a coordinated, cell-wide process. In parallel, the density of IEG-expressing neurons sharply declines. Double labeling with TRAP and c-Fos reveals that nearly two-thirds of the rule-memory engram neurons were engaged from the beginning of training. Silencing TRAP-expressing neurons using DREADDs leads to a complete loss of rule memory. We propose that rule learning occurs at a discrete moment, and is developed through a gradual process that stabilizes the memory of the rule.",
         "added":  "2025-08-13"
     },
     {
@@ -4721,6 +4748,34 @@
         "added":  "2025-07-31"
     },
     {
+        "key":  "PPR:PPR1055434",
+        "source":  "PPR",
+        "id":  "PPR1055434",
+        "pmid":  null,
+        "pmcid":  null,
+        "doi":  "10.1101/2025.07.21.666026",
+        "title":  "Central Amygdala Neuronal Ensembles Coordinate Visceral Pain and Its Affective Behaviors",
+        "authors":  "Samineni VK, Sackey JN, Li J, Yang L, Chamessian A, Sewell SB, Hahm H, Zhang Y, Zhang B, Gereau RW.",
+        "lastAuthorAffiliation":  "",
+        "journal":  "bioRxiv",
+        "year":  "2025",
+        "pubDate":  "2025-07-25",
+        "isPreprint":  true,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://doi.org/10.1101/2025.07.21.666026",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "peur",
+                       "douleur"
+                   ],
+        "keywords":  "",
+        "abstract":  "Summary : Visceral pain and its affective component associated with cystitis remain poorly understood. Here, we delineate the role of central amygdala (CeA) neuronal ensembles in encoding and modulating cystitis-induced bladder pain and its affective components. Utilizing a multidisciplinary approach combining behavioral assays, optogenetic manipulations, whole-cell electrophysiology, and activity-dependent genetic labeling, we identified functionally discrete CeA subpopulations that are selectively recruited during bladder inflammation. Bidirectional optogenetic modulation of these ensembles produced opposing effects on nocifensive and anxiety-like behaviors, indicating their causal involvement. Single-nucleus RNA sequencing of FosTRAP-labeled neurons revealed distinct transcriptional signatures associated with inflammatory activation. Integrating electrophysiological and transcriptomic data, we demonstrate that cystitis drives cell type–specific adaptations in CeA circuits. These findings provide mechanistic insight and uncover a molecularly and functionally defined CeA ensemble that orchestrates the sensory and affective dimensions of visceral pain.",
+        "added":  "2025-07-25"
+    },
+    {
         "key":  "MED:40709549",
         "source":  "MED",
         "id":  "40709549",
@@ -4747,34 +4802,6 @@
                    ],
         "keywords":  "Mouse; Network; Neuroscience; systems biology; computational biology; immediate early gene; Learned Helplessness; Engram; Activity Mapping",
         "abstract":  "In the last decade, activity-dependent strategies for labeling multiple immediate early gene ensembles in mice have generated unprecedented insight into the mechanisms of memory encoding, storage, and retrieval. However, few strategies exist for brain-wide mapping of multiple ensembles, including their overlapping population, and none incorporate capabilities for downstream network analysis. Here, we introduce a scalable workflow to analyze traditionally coronally sectioned datasets produced by activity-dependent tagging systems. Intrinsic to this pipeline is simple multi-ensemble atlas registration and statistical testing in R (SMARTTR), an R package which wraps mapping capabilities with functions for statistical analysis and network visualization, and support for import of external datasets. We demonstrate the versatility of SMARTTR by mapping the ensembles underlying the acquisition and expression of learned helplessness (LH), a robust stress model. Applying network analysis, we find that exposure to inescapable shock (IS), compared to context training, results in decreased centrality of regions engaged in spatial and contextual processing and higher influence of regions involved in somatosensory and affective processing. During LH expression, the substantia nigra emerges as a highly influential region that shows a functional reversal following IS, indicating a possible regulatory function of motor activity during helplessness. We also report that IS results in a robust decrease in reactivation activity across a number of cortical, hippocampal, and amygdalar regions, indicating suppression of ensemble reactivation may be a neurobiological signature of LH. These results highlight the emergent insights uniquely garnered by applying our analysis approach to multiple ensemble datasets and demonstrate the strength of our workflow as a hypothesis-generating toolkit.",
-        "added":  "2025-07-25"
-    },
-    {
-        "key":  "PPR:PPR1055434",
-        "source":  "PPR",
-        "id":  "PPR1055434",
-        "pmid":  null,
-        "pmcid":  null,
-        "doi":  "10.1101/2025.07.21.666026",
-        "title":  "Central Amygdala Neuronal Ensembles Coordinate Visceral Pain and Its Affective Behaviors",
-        "authors":  "Samineni VK, Sackey JN, Li J, Yang L, Chamessian A, Sewell SB, Hahm H, Zhang Y, Zhang B, Gereau RW.",
-        "lastAuthorAffiliation":  "",
-        "journal":  "bioRxiv",
-        "year":  "2025",
-        "pubDate":  "2025-07-25",
-        "isPreprint":  true,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://doi.org/10.1101/2025.07.21.666026",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "peur",
-                       "douleur"
-                   ],
-        "keywords":  "",
-        "abstract":  "Summary : Visceral pain and its affective component associated with cystitis remain poorly understood. Here, we delineate the role of central amygdala (CeA) neuronal ensembles in encoding and modulating cystitis-induced bladder pain and its affective components. Utilizing a multidisciplinary approach combining behavioral assays, optogenetic manipulations, whole-cell electrophysiology, and activity-dependent genetic labeling, we identified functionally discrete CeA subpopulations that are selectively recruited during bladder inflammation. Bidirectional optogenetic modulation of these ensembles produced opposing effects on nocifensive and anxiety-like behaviors, indicating their causal involvement. Single-nucleus RNA sequencing of FosTRAP-labeled neurons revealed distinct transcriptional signatures associated with inflammatory activation. Integrating electrophysiological and transcriptomic data, we demonstrate that cystitis drives cell type–specific adaptations in CeA circuits. These findings provide mechanistic insight and uncover a molecularly and functionally defined CeA ensemble that orchestrates the sensory and affective dimensions of visceral pain.",
         "added":  "2025-07-25"
     },
     {
@@ -4945,6 +4972,33 @@
         "added":  "2025-07-08"
     },
     {
+        "key":  "MED:40595505",
+        "source":  "MED",
+        "id":  "40595505",
+        "pmid":  "40595505",
+        "pmcid":  "PMC12216190",
+        "doi":  "10.1038/s41467-025-60529-3",
+        "title":  "A molecularly defined brain circuit module for regulating panic-like defensive state.",
+        "authors":  "Zhao M, Zhang L, Chen Z, Zhang S, Cheng X, Huang M, Li X, Gu H, Guan X, Geng D, Li Y, Tu Y, Xie Z, Zhang F, Ma H, Li X, Li D, Wu QF, Cao P.",
+        "lastAuthorAffiliation":  "National Institute of Biological Sciences, Beijing, China. caopeng@nibs.ac.cn.",
+        "journal":  "Nature communications",
+        "year":  "2025",
+        "pubDate":  "2025-07-01",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC12216190",
+        "citedBy":  3,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "peur"
+                   ],
+        "keywords":  "",
+        "abstract":  "Panic is an episode of strong defensive state, characterized by intense fear and severe physical symptoms such as elevated cardiorespiratory activities. How the brain generates panic state remains poorly understood. Here, we developed a robot-based experimental paradigm to evoke panic-like defensive state in mice. When stimulated by the robot, mice exhibited jumping escapes and elevated cardiorespiratory activities. With this paradigm, we identified Cbln2-expressing (Cbln2+) neurons in the posterior hypothalamic nucleus (PHN) as a key neuronal population essential for the induction of panic-like defensive state. Activation of Cbln2+ PHN neurons induced behavioral and physical symptoms of panic-like defensive state. These neurons were strongly activated by noxious mechanical stimuli and encode jumping escape vigor. They were synaptically innervated by anxiety-associated brain areas and provoked panic-like defensive state via their projection to the periaqueductal gray. Together, our results reveal a molecularly defined circuit module that regulates the panic-like defensive state in mice.",
+        "added":  "2025-07-01"
+    },
+    {
         "key":  "MED:41048561",
         "source":  "MED",
         "id":  "41048561",
@@ -4970,33 +5024,6 @@
                    ],
         "keywords":  "",
         "abstract":  "Neuropathic pain remains a challenging clinical condition due to its resistance to conventional analgesics. The purinergic P2X4 receptor (P2X4R), an ATP-gated ion channel, is upregulated in sensory neurons and glial cells following nerve injury and is pivotal in chronic pain pathogenesis. This study evaluates the therapeutic potential of a novel humanized single-chain variable fragment antibody (hP2X4R scFv) targeting P2X4R in male mice models of neuropathic pain. Using spared nerve injury (SNI) and foramen rotundum inflammatory compression of the trigeminal infraorbital nerve (FRICT-ION) models, we demonstrate that a single intraperitoneal dose of hP2X4R scFv significantly reverses mechanical hypersensitivity for up to four weeks. Electrophysiological recordings from FosTRAP mice revealed that hP2X4R scFv reduced the excitability of Fos+ neurons in the spinal dorsal horn and ventrolateral periaqueductal gray (vlPAG), key regions involved in pain processing. In vitro, patch-clamp studies further showed that hP2X4R scFv selectively decreased action potential firing in larger diameter dorsal root ganglion (DRG) and trigeminal ganglion (TG) neurons from SNI and FRICT-ION mice, respectively, without affecting naïve neurons. These findings suggest that hP2X4R scFv modulates both central and peripheral neuronal excitability associated with chronic pain. The specificity and long-lasting efficacy of hP2X4R scFv highlights its promise as a non-opioid therapeutic candidate for neuropathic pain management.",
-        "added":  "2025-07-01"
-    },
-    {
-        "key":  "MED:40595505",
-        "source":  "MED",
-        "id":  "40595505",
-        "pmid":  "40595505",
-        "pmcid":  "PMC12216190",
-        "doi":  "10.1038/s41467-025-60529-3",
-        "title":  "A molecularly defined brain circuit module for regulating panic-like defensive state.",
-        "authors":  "Zhao M, Zhang L, Chen Z, Zhang S, Cheng X, Huang M, Li X, Gu H, Guan X, Geng D, Li Y, Tu Y, Xie Z, Zhang F, Ma H, Li X, Li D, Wu QF, Cao P.",
-        "lastAuthorAffiliation":  "National Institute of Biological Sciences, Beijing, China. caopeng@nibs.ac.cn.",
-        "journal":  "Nature communications",
-        "year":  "2025",
-        "pubDate":  "2025-07-01",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC12216190",
-        "citedBy":  3,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "peur"
-                   ],
-        "keywords":  "",
-        "abstract":  "Panic is an episode of strong defensive state, characterized by intense fear and severe physical symptoms such as elevated cardiorespiratory activities. How the brain generates panic state remains poorly understood. Here, we developed a robot-based experimental paradigm to evoke panic-like defensive state in mice. When stimulated by the robot, mice exhibited jumping escapes and elevated cardiorespiratory activities. With this paradigm, we identified Cbln2-expressing (Cbln2+) neurons in the posterior hypothalamic nucleus (PHN) as a key neuronal population essential for the induction of panic-like defensive state. Activation of Cbln2+ PHN neurons induced behavioral and physical symptoms of panic-like defensive state. These neurons were strongly activated by noxious mechanical stimuli and encode jumping escape vigor. They were synaptically innervated by anxiety-associated brain areas and provoked panic-like defensive state via their projection to the periaqueductal gray. Together, our results reveal a molecularly defined circuit module that regulates the panic-like defensive state in mice.",
         "added":  "2025-07-01"
     },
     {
@@ -5054,6 +5081,34 @@
         "added":  "2025-06-19"
     },
     {
+        "key":  "MED:40543254",
+        "source":  "MED",
+        "id":  "40543254",
+        "pmid":  "40543254",
+        "pmcid":  null,
+        "doi":  "10.1016/j.sleep.2025.106644",
+        "title":  "The paraventricular thalamic nucleus is involved in sleep-fragmentation-associated cardiac dysfunction after acute myocardial infarction.",
+        "authors":  "Bo Y, Tseng YT, Su G, Zhao B, Liang L, Wang L, Zhou X.",
+        "lastAuthorAffiliation":  "Cardiac Pacing and Electrophysiology Department, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, 830054, China; Xinjiang Key Laboratory of Cardiac Electrophysiology and Cardiac Remodeling, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, 830054, China. Electronic address: zhouxhuiyf@163.com.",
+        "journal":  "Sleep medicine",
+        "year":  "2025",
+        "pubDate":  "2025-06-16",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  false,
+        "freeUrl":  null,
+        "citedBy":  1,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "sommeil",
+                       "methode"
+                   ],
+        "keywords":  "Sleep; Myocardial infarction; Paraventricular Nucleus Of The Thalamus; Chemogenetics; Dreadds",
+        "abstract":  "Background : Sleep is essential for cardiac recovery after myocardial infarction (MI), but the impact of altered sleep architecture on repair remains unclear.\nObjective : To investigate how sleep fragmentation affects cardiac repair post-MI and identify underlying neural mechanisms.\nMethods : In a mouse model of MI, we assessed sleep patterns and cardiac function. An activity-dependent genetic labeling system in TRAP2 mice was used to identify brain regions involved in MI-induced sleep disturbances. Chemogenetic inhibition of glutamatergic neurons in the paraventricular thalamus (PVT) was performed to evaluate its role in sleep and cardiac regulation.\nResults : Increased non-rapid eye movement (NREM) sleep fragmentation was negatively associated with cardiac recovery. Inhibition of PVT glutamatergic activity reduced sleep fragmentation and significantly improved cardiac repair.\nConclusion : Our findings highlight the importance of sleep continuity in post-MI healing and identify the PVT as a key neural regulator of sleep-cardiac interaction. Targeting this pathway may offer a novel therapeutic approach to enhance MI recovery.",
+        "added":  "2025-06-16"
+    },
+    {
         "key":  "MED:40527010",
         "source":  "MED",
         "id":  "40527010",
@@ -5080,34 +5135,6 @@
                    ],
         "keywords":  "Memory; Obesity; Connectivity; Adolescence; Intermittent Fasting; Engram",
         "abstract":  "Background : Highly caloric food consumed around the clock perturbs the metabolism and cognitive functioning. We hypothesised that obesogenic food could alter neuronal representations of memory depending on the feeding-fasting cycle.\nMethods : We tracked memory performance, dendritic spine dynamics and neuronal representations of memory in C57Bl6J mice fed obesogenic food ad libitum from peri-adolescence. We aimed to correct energy rich diet-induced plasticity deficits and cognitive impairment with time-restricted feeding in males and females. We further used chemogenetics, pharmacology and knock-in mice to investigate functional correlates underlying diet-induced neurocognitive impairments.\nFindings : We found that changes in the feeding-fasting cycle reverted the effects of ad libitum obesogenic food on memory impairment in both sexes (n = 55, p = 0.003). Concurrently, it also corrected the increased dendritic spine maintenance and neuroactivity in hippocampus and the decreased spine maintenance and activity in parietal cortex (n = 48, p \u003c 0.005). Bi-directional effects in cortex and hippocampus mediated by glucocorticoid signalling are causal to behavioural changes (n = 91, p = 0.0008), and scaling hippocampal with cortical activities restored memory in mice fed obesogenic food (n = 44, p = 0.02).\nInterpretation : These results indicate that meal scheduling is a promising approach to confront glucocorticoid signalling bias and memory deficits caused by obesogenic food.\nFunding : Agence Nationale de la Recherche (ANR-21-CE14-0086), Fondation pour la Recherche sur le Cerveau (FRC).",
-        "added":  "2025-06-16"
-    },
-    {
-        "key":  "MED:40543254",
-        "source":  "MED",
-        "id":  "40543254",
-        "pmid":  "40543254",
-        "pmcid":  null,
-        "doi":  "10.1016/j.sleep.2025.106644",
-        "title":  "The paraventricular thalamic nucleus is involved in sleep-fragmentation-associated cardiac dysfunction after acute myocardial infarction.",
-        "authors":  "Bo Y, Tseng YT, Su G, Zhao B, Liang L, Wang L, Zhou X.",
-        "lastAuthorAffiliation":  "Cardiac Pacing and Electrophysiology Department, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, 830054, China; Xinjiang Key Laboratory of Cardiac Electrophysiology and Cardiac Remodeling, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, 830054, China. Electronic address: zhouxhuiyf@163.com.",
-        "journal":  "Sleep medicine",
-        "year":  "2025",
-        "pubDate":  "2025-06-16",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  false,
-        "freeUrl":  null,
-        "citedBy":  1,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "sommeil",
-                       "methode"
-                   ],
-        "keywords":  "Sleep; Myocardial infarction; Paraventricular Nucleus Of The Thalamus; Chemogenetics; Dreadds",
-        "abstract":  "Background : Sleep is essential for cardiac recovery after myocardial infarction (MI), but the impact of altered sleep architecture on repair remains unclear.\nObjective : To investigate how sleep fragmentation affects cardiac repair post-MI and identify underlying neural mechanisms.\nMethods : In a mouse model of MI, we assessed sleep patterns and cardiac function. An activity-dependent genetic labeling system in TRAP2 mice was used to identify brain regions involved in MI-induced sleep disturbances. Chemogenetic inhibition of glutamatergic neurons in the paraventricular thalamus (PVT) was performed to evaluate its role in sleep and cardiac regulation.\nResults : Increased non-rapid eye movement (NREM) sleep fragmentation was negatively associated with cardiac recovery. Inhibition of PVT glutamatergic activity reduced sleep fragmentation and significantly improved cardiac repair.\nConclusion : Our findings highlight the importance of sleep continuity in post-MI healing and identify the PVT as a key neural regulator of sleep-cardiac interaction. Targeting this pathway may offer a novel therapeutic approach to enhance MI recovery.",
         "added":  "2025-06-16"
     },
     {
@@ -6287,34 +6314,6 @@
         "added":  "2025-02-06"
     },
     {
-        "key":  "MED:39909575",
-        "source":  "MED",
-        "id":  "39909575",
-        "pmid":  "39909575",
-        "pmcid":  "PMC11800755",
-        "doi":  "10.1523/jneurosci.0467-24.2024",
-        "title":  "A New Insight into the Role of CART Peptide in Serotonergic Function and Anxiety.",
-        "authors":  "Balasubramanian N, Wang R, Ismail S, Hartman B, Aboushaar Z, Marcinkiewcz CA.",
-        "lastAuthorAffiliation":  "Department of Neuroscience and Pharmacology, University of Iowa, Iowa City, Iowa 52242 catherine-marcinkiewcz@uiowa.edu.",
-        "journal":  "The Journal of neuroscience : the official journal of the Society for Neuroscience",
-        "year":  "2025",
-        "pubDate":  "2025-02-05",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC11800755",
-        "citedBy":  11,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "cocaine",
-                       "peur"
-                   ],
-        "keywords":  "5-HT; Dorsal raphe nucleus; Anxiety; Cart; Edinger–westphal Nucleus",
-        "abstract":  "Cocaine- and amphetamine-regulated transcript (CART) peptide has been implicated in stress-related behaviors that are regulated by central serotonergic (5-HT) systems in the dorsal raphe nucleus (DRN). Here, we aimed to investigate the interaction between CART and DRN 5-HTergic systems after initially observing CART axonal terminals in the DRN. We found that microinfusion of CART peptide (55-102) into the DRN-induced anxiogenic effects in male C57BL/6J mice, while central administration of CART reduced c-Fos in 5-HTDRN neurons. This inhibitory effect of exogenous CART on 5-HTDRN activity and local 5-HT release was also demonstrated via in vivo fiber photometry coupled with calcium and 5-HT biosensors. CART inputs to the DRN were observed in various subcortical nuclei, but only those in the centrally projecting Edinger-Westphal nucleus (EWcp) were highly responsive to stress. Chemogenetic activation of these DRN-projecting CARTEWcp neurons recapitulated the effects of intra-DRN CART infusion on anxiety-like behavior in males, but not in females, suggesting a sex-specific role for this pathway. Interestingly, CARTEWcp projections to the DRN made direct synaptic contact primarily with non-5-HT neurons, which were also found to express putative CART receptors. Furthermore, chemogenetic stimulation of this CARTEWcp→DRN pathway inhibited 5-HT neurons while increasing activity in local GABAergic neurons. In summary, this study establishes for the first time a neuromodulatory role for CARTEWcp neurons in 5-HTDRN neurotransmission and suggests that CART may drive anxiety-like behavior by promoting feedforward inhibition of 5-HT neurons.",
-        "added":  "2025-02-05"
-    },
-    {
         "key":  "MED:39907057",
         "source":  "MED",
         "id":  "39907057",
@@ -6341,6 +6340,34 @@
                    ],
         "keywords":  "Memory; DNA methylation; Brain diseases; Engram",
         "abstract":  "Understanding the neural mechanisms of memory has been one of the key questions in biology. Long-term memory, specifically, allows one to travel mentally without constraints of time and space. A long-term memory must have gone through a series of temporal processes: encoding, consolidation, storage, and retrieval. Decades of studies have revealed cellular and molecular mechanisms underlying each process. In this article, we first review the emerging concept of memory engrams and technologies of engram labeling, as these methods provide a new avenue to study the molecular mechanisms for memory. Then, we focus on DNA methylation and its role in long-term memory. Finally, we discuss some key remaining questions in this field and their implications in memory-related disease.",
+        "added":  "2025-02-05"
+    },
+    {
+        "key":  "MED:39909575",
+        "source":  "MED",
+        "id":  "39909575",
+        "pmid":  "39909575",
+        "pmcid":  "PMC11800755",
+        "doi":  "10.1523/jneurosci.0467-24.2024",
+        "title":  "A New Insight into the Role of CART Peptide in Serotonergic Function and Anxiety.",
+        "authors":  "Balasubramanian N, Wang R, Ismail S, Hartman B, Aboushaar Z, Marcinkiewcz CA.",
+        "lastAuthorAffiliation":  "Department of Neuroscience and Pharmacology, University of Iowa, Iowa City, Iowa 52242 catherine-marcinkiewcz@uiowa.edu.",
+        "journal":  "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+        "year":  "2025",
+        "pubDate":  "2025-02-05",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC11800755",
+        "citedBy":  11,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "cocaine",
+                       "peur"
+                   ],
+        "keywords":  "5-HT; Dorsal raphe nucleus; Anxiety; Cart; Edinger–westphal Nucleus",
+        "abstract":  "Cocaine- and amphetamine-regulated transcript (CART) peptide has been implicated in stress-related behaviors that are regulated by central serotonergic (5-HT) systems in the dorsal raphe nucleus (DRN). Here, we aimed to investigate the interaction between CART and DRN 5-HTergic systems after initially observing CART axonal terminals in the DRN. We found that microinfusion of CART peptide (55-102) into the DRN-induced anxiogenic effects in male C57BL/6J mice, while central administration of CART reduced c-Fos in 5-HTDRN neurons. This inhibitory effect of exogenous CART on 5-HTDRN activity and local 5-HT release was also demonstrated via in vivo fiber photometry coupled with calcium and 5-HT biosensors. CART inputs to the DRN were observed in various subcortical nuclei, but only those in the centrally projecting Edinger-Westphal nucleus (EWcp) were highly responsive to stress. Chemogenetic activation of these DRN-projecting CARTEWcp neurons recapitulated the effects of intra-DRN CART infusion on anxiety-like behavior in males, but not in females, suggesting a sex-specific role for this pathway. Interestingly, CARTEWcp projections to the DRN made direct synaptic contact primarily with non-5-HT neurons, which were also found to express putative CART receptors. Furthermore, chemogenetic stimulation of this CARTEWcp→DRN pathway inhibited 5-HT neurons while increasing activity in local GABAergic neurons. In summary, this study establishes for the first time a neuromodulatory role for CARTEWcp neurons in 5-HTDRN neurotransmission and suggests that CART may drive anxiety-like behavior by promoting feedforward inhibition of 5-HT neurons.",
         "added":  "2025-02-05"
     },
     {
@@ -6898,6 +6925,33 @@
         "added":  "2024-10-26"
     },
     {
+        "key":  "MED:40217500",
+        "source":  "MED",
+        "id":  "40217500",
+        "pmid":  "40217500",
+        "pmcid":  "PMC11960280",
+        "doi":  "10.1186/s42494-024-00174-3",
+        "title":  "\"Catch me if you can\" - locating the \"Black Sheep\" neurons after early-life seizures.",
+        "authors":  "Tang Y, Guo X, Yan M, Xu C.",
+        "lastAuthorAffiliation":  "Key Laboratory of Neuropharmacology and Translational Medicine of Zhejiang Province, School of Pharmaceutical Science, Zhejiang Chinese Medical University, Hangzhou, 310053, Zhejiang, China. xucenglin5zz@zju.edu.cn.",
+        "journal":  "Acta epileptologica",
+        "year":  "2024",
+        "pubDate":  "2024-10-25",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC11960280",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "cognition"
+                   ],
+        "keywords":  "",
+        "abstract":  "Unprovoked seizures in early life are one of the most severe conditions in pediatric neurology, and are often associated with long-lasting cognitive and behavioral deficits, as well as pharmacoresistant epilepsy in adulthood in some conditions. Unillustrated mechanisms greatly restrict the development of preventive strategies for early-life seizures (ELSs) related neuronal impairments. The recent groundbreaking study published in The Journal of Clinical Investigation represents a giant leap forward in understanding the complex pathogenesis mechanism and developing targeted therapies for ELS related neuronal impairments. The authors conducted elegant experiments to locate the activated pyramidal neuron subpopulation in the hippocampus and demonstrated the altered functions of (α-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid)-type glutamate receptors (AMPARs). And we believe that the conclusions of this study may assist in further translational efforts to identify preventive targets for neurological disorders associated with early life seizures and propose new avenues for further exploration in this field.",
+        "added":  "2024-10-25"
+    },
+    {
         "key":  "MED:39460938",
         "source":  "MED",
         "id":  "39460938",
@@ -6924,33 +6978,6 @@
                    ],
         "keywords":  "Fos; Diazepam; Anxiety; Anesthetics; BNST; heart rate variability; Anxiolysis; Cp: Neuroscience",
         "abstract":  "Low doses of general anesthetics like ketamine and dexmedetomidine have anxiolytic properties independent of their sedative effects, but the underlying mechanisms remain unclear. We discovered a population of GABAergic neurons in the oval division of the bed nucleus of the stria terminalis that are activated by multiple anesthetics and the anxiolytic drug diazepam (ovBNSTGA). The majority of ovBNSTGA neurons express neurotensin receptor 1 (Ntsr1) and form circuits with brain regions known to regulate anxiety and stress responses. Optogenetic activation of ovBNSTGA or ovBNSTNtsr1 neurons significantly attenuated anxiety-like behaviors in both naive animals and mice with inflammatory pain, while inhibition of these cells elevated anxiety. Activation of these neurons decreased heart rate and increased heart rate variability, suggesting that they reduce anxiety by modulating autonomic responses. Our study identifies ovBNSTGA/ovBNSTNtsr1 neurons as a common neural substrate mediating the anxiolytic effect of low-dose anesthetics and a potential therapeutic target for treating anxiety-related disorders.",
-        "added":  "2024-10-25"
-    },
-    {
-        "key":  "MED:40217500",
-        "source":  "MED",
-        "id":  "40217500",
-        "pmid":  "40217500",
-        "pmcid":  "PMC11960280",
-        "doi":  "10.1186/s42494-024-00174-3",
-        "title":  "\"Catch me if you can\" - locating the \"Black Sheep\" neurons after early-life seizures.",
-        "authors":  "Tang Y, Guo X, Yan M, Xu C.",
-        "lastAuthorAffiliation":  "Key Laboratory of Neuropharmacology and Translational Medicine of Zhejiang Province, School of Pharmaceutical Science, Zhejiang Chinese Medical University, Hangzhou, 310053, Zhejiang, China. xucenglin5zz@zju.edu.cn.",
-        "journal":  "Acta epileptologica",
-        "year":  "2024",
-        "pubDate":  "2024-10-25",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC11960280",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "cognition"
-                   ],
-        "keywords":  "",
-        "abstract":  "Unprovoked seizures in early life are one of the most severe conditions in pediatric neurology, and are often associated with long-lasting cognitive and behavioral deficits, as well as pharmacoresistant epilepsy in adulthood in some conditions. Unillustrated mechanisms greatly restrict the development of preventive strategies for early-life seizures (ELSs) related neuronal impairments. The recent groundbreaking study published in The Journal of Clinical Investigation represents a giant leap forward in understanding the complex pathogenesis mechanism and developing targeted therapies for ELS related neuronal impairments. The authors conducted elegant experiments to locate the activated pyramidal neuron subpopulation in the hippocampus and demonstrated the altered functions of (α-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid)-type glutamate receptors (AMPARs). And we believe that the conclusions of this study may assist in further translational efforts to identify preventive targets for neurological disorders associated with early life seizures and propose new avenues for further exploration in this field.",
         "added":  "2024-10-25"
     },
     {
@@ -7036,33 +7063,6 @@
         "added":  "2024-09-24"
     },
     {
-        "key":  "PPR:PPR976610",
-        "source":  "PPR",
-        "id":  "PPR976610",
-        "pmid":  null,
-        "pmcid":  null,
-        "doi":  "10.1101/2024.09.16.611953",
-        "title":  "Establishment of an optimized and automated workflow for whole brain probing of neuronal activity.",
-        "authors":  "CABRERA S, VACHOUD N, BREUILLY M, DESMERCIERES S, MACIEL RM, MEYER-DILHET G, ELLOUZE S, COURCHET J, LUPPI P, MANDAIRON N, RAINETEAU O.",
-        "lastAuthorAffiliation":  "",
-        "journal":  "bioRxiv",
-        "year":  "2024",
-        "pubDate":  "2024-09-16",
-        "isPreprint":  true,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://doi.org/10.1101/2024.09.16.611953",
-        "citedBy":  0,
-        "isMeeting":  false,
-        "trap2InAbstract":  true,
-        "themes":  [
-                       "methode"
-                   ],
-        "keywords":  "",
-        "abstract":  "Behaviors are encoded by widespread neural circuits within the brain that change with age and experience. Immunodetection of the immediate early gene c-Fos has been successfully used for decades to reveal neural circuits active during specific tasks or conditions. Our objectives here were to develop and benchmark a workflow that circumvents classical temporal and spatial limitations associated with c-Fos quantification. We combined c-Fos immunohistochemistry with c-Fos driven Cre-dependant tdTomato expression in the TRAP2 mice, to visualize and perform a direct comparison of neural circuits activated at different times or during different tasks. By using open-source software (QuPath and ABBA), we established a workflow that optimize and automate cell detection, cell classification (e.g. c-Fos vs. c-Fos/tdTomato) and whole brain registration. We demonstrate that this workflow, based on fully automatic scripts, allows accurate cell number quantification with minimal interindividual variability. Further, interrogation of brain atlases at different scales (from simplified to detailed) allows gradually zooming on brain regions to explore spatial distribution of activated cells. We illustrate the potential of this approach by comparing patterns of neuronal activation in various contexts (two vigilance states, complex behavioral tasks...), in separate groups of mice or at two time points in the same animals. Finally, we explore software (BrainRender) for intuitive representation of the results. Altogether, this automated workflow accessible to all labs with some expertise in histology, allows an unbiased, fast and accurate analysis of the whole brain activity pattern at the cellular level, in various contexts.",
-        "added":  "2024-09-16"
-    },
-    {
         "key":  "MED:39285227",
         "source":  "MED",
         "id":  "39285227",
@@ -7087,6 +7087,33 @@
                    ],
         "keywords":  "",
         "abstract":  "",
+        "added":  "2024-09-16"
+    },
+    {
+        "key":  "PPR:PPR976610",
+        "source":  "PPR",
+        "id":  "PPR976610",
+        "pmid":  null,
+        "pmcid":  null,
+        "doi":  "10.1101/2024.09.16.611953",
+        "title":  "Establishment of an optimized and automated workflow for whole brain probing of neuronal activity.",
+        "authors":  "CABRERA S, VACHOUD N, BREUILLY M, DESMERCIERES S, MACIEL RM, MEYER-DILHET G, ELLOUZE S, COURCHET J, LUPPI P, MANDAIRON N, RAINETEAU O.",
+        "lastAuthorAffiliation":  "",
+        "journal":  "bioRxiv",
+        "year":  "2024",
+        "pubDate":  "2024-09-16",
+        "isPreprint":  true,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://doi.org/10.1101/2024.09.16.611953",
+        "citedBy":  0,
+        "isMeeting":  false,
+        "trap2InAbstract":  true,
+        "themes":  [
+                       "methode"
+                   ],
+        "keywords":  "",
+        "abstract":  "Behaviors are encoded by widespread neural circuits within the brain that change with age and experience. Immunodetection of the immediate early gene c-Fos has been successfully used for decades to reveal neural circuits active during specific tasks or conditions. Our objectives here were to develop and benchmark a workflow that circumvents classical temporal and spatial limitations associated with c-Fos quantification. We combined c-Fos immunohistochemistry with c-Fos driven Cre-dependant tdTomato expression in the TRAP2 mice, to visualize and perform a direct comparison of neural circuits activated at different times or during different tasks. By using open-source software (QuPath and ABBA), we established a workflow that optimize and automate cell detection, cell classification (e.g. c-Fos vs. c-Fos/tdTomato) and whole brain registration. We demonstrate that this workflow, based on fully automatic scripts, allows accurate cell number quantification with minimal interindividual variability. Further, interrogation of brain atlases at different scales (from simplified to detailed) allows gradually zooming on brain regions to explore spatial distribution of activated cells. We illustrate the potential of this approach by comparing patterns of neuronal activation in various contexts (two vigilance states, complex behavioral tasks...), in separate groups of mice or at two time points in the same animals. Finally, we explore software (BrainRender) for intuitive representation of the results. Altogether, this automated workflow accessible to all labs with some expertise in histology, allows an unbiased, fast and accurate analysis of the whole brain activity pattern at the cellular level, in various contexts.",
         "added":  "2024-09-16"
     },
     {
@@ -7232,35 +7259,6 @@
         "added":  "2024-08-21"
     },
     {
-        "key":  "MED:39158823",
-        "source":  "MED",
-        "id":  "39158823",
-        "pmid":  "39158823",
-        "pmcid":  "PMC12015000",
-        "doi":  "10.1007/s12264-024-01278-z",
-        "title":  "Anterior Cingulate Cortex Contributes to the Hyperlocomotion under Nitrogen Narcosis.",
-        "authors":  "Peng B, Wu XB, Zhang ZJ, Cao DL, Zhao LX, Wu H, Gao YJ.",
-        "lastAuthorAffiliation":  "Medical School, Institute of Special Environmental Medicine, Co-innovation Center of Neuroregeneration, Nantong University, Jiangsu, 226019, China. gaoyongjing@ntu.edu.cn.",
-        "journal":  "Neuroscience bulletin",
-        "year":  "2025",
-        "pubDate":  "2024-08-19",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC12015000",
-        "citedBy":  6,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "cognition",
-                       "recompense",
-                       "cocaine_txt"
-                   ],
-        "keywords":  "ACC; Nitrogen narcosis; DMS; Neural Circuits; Hyperlocomotion",
-        "abstract":  "Nitrogen narcosis is a neurological syndrome that manifests when humans or animals encounter hyperbaric nitrogen, resulting in a range of motor, emotional, and cognitive abnormalities. The anterior cingulate cortex (ACC) is known for its significant involvement in regulating motivation, cognition, and action. However, its specific contribution to nitrogen narcosis-induced hyperlocomotion and the underlying mechanisms remain poorly understood. Here we report that exposure to hyperbaric nitrogen notably increased the locomotor activity of mice in a pressure-dependent manner. Concurrently, this exposure induced heightened activation among neurons in both the ACC and dorsal medial striatum (DMS). Notably, chemogenetic inhibition of ACC neurons effectively suppressed hyperlocomotion. Conversely, chemogenetic excitation lowered the hyperbaric pressure threshold required to induce hyperlocomotion. Moreover, both chemogenetic inhibition and genetic ablation of activity-dependent neurons within the ACC reduced the hyperlocomotion. Further investigation revealed that ACC neurons project to the DMS, and chemogenetic inhibition of ACC-DMS projections resulted in a reduction in hyperlocomotion. Finally, nitrogen narcosis led to an increase in local field potentials in the theta frequency band and a decrease in the alpha frequency band in both the ACC and DMS. These results collectively suggest that excitatory neurons within the ACC, along with their projections to the DMS, play a pivotal role in regulating the hyperlocomotion induced by exposure to hyperbaric nitrogen.",
-        "added":  "2024-08-19"
-    },
-    {
         "key":  "PPR:PPR897744",
         "source":  "PPR",
         "id":  "PPR897744",
@@ -7289,6 +7287,35 @@
                    ],
         "keywords":  "",
         "abstract":  "Background: : In rodents, third-trimester equivalent alcohol exposure (TTAE) produces significant deficits in hippocampal-dependent memory processes such as contextual fear conditioning (CFC). The present study sought to characterize changes in both behavior and Fos+ neurons following CFC in ethanol (EtOH)-treated versus saline-treated mice using TRAP2:Ai14 mice that permanently label Fos+ neurons following a tamoxifen injection. We hypothesized that TTAE would produce long-lasting disruptions to the networks engaged following CFC with a particular emphasis on the limbic memory system.\nMethods: : On postnatal day 7, mice received either two injections of saline or 2.5 g/kg EtOH spaced 2 hours apart. The mice were left undisturbed until they reached adulthood, at which point they underwent CFC. After context exposure on day 2, mice received a tamoxifen injection. Brain tissue was harvested. Slides were automatically imaged using a Zeiss AxioScanner. Manual counts on a priori regions of interest were conducted. Automated counts were performed on the whole brain using the QUINT 2D stitching pipeline. Last, novel network analyses were applied to identify future regions of interest.\nResults: : TTAE reduced context recall on day 2 of CFC. Fos+ neural density increased in the CA1 and CA3. Fos+ counts were reduced in the anteroventral (AV) and anterodorsal thalamus. The limbic memory system showed significant hyperconnectivity in male TTAE mice and the AV shifted affinity towards hippocampal subregions. Last, novel regions such as a subparafascicular area and basomedial amygdalar nucleus were implicated as important mediators.\nDiscussion: : These results suggest that CFC is mediated by the limbic memory system and is disrupted following TTAE. Given the increase in CA1 and CA3 activity, a potential hypothesis is that TTAE causes disruptions to memory encoding following day 1 conditioning. Future studies will aim to determine whether this disruption specifically affects the encoding or retrieval of fear memories.",
+        "added":  "2024-08-19"
+    },
+    {
+        "key":  "MED:39158823",
+        "source":  "MED",
+        "id":  "39158823",
+        "pmid":  "39158823",
+        "pmcid":  "PMC12015000",
+        "doi":  "10.1007/s12264-024-01278-z",
+        "title":  "Anterior Cingulate Cortex Contributes to the Hyperlocomotion under Nitrogen Narcosis.",
+        "authors":  "Peng B, Wu XB, Zhang ZJ, Cao DL, Zhao LX, Wu H, Gao YJ.",
+        "lastAuthorAffiliation":  "Medical School, Institute of Special Environmental Medicine, Co-innovation Center of Neuroregeneration, Nantong University, Jiangsu, 226019, China. gaoyongjing@ntu.edu.cn.",
+        "journal":  "Neuroscience bulletin",
+        "year":  "2025",
+        "pubDate":  "2024-08-19",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC12015000",
+        "citedBy":  6,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "cognition",
+                       "recompense",
+                       "cocaine_txt"
+                   ],
+        "keywords":  "ACC; Nitrogen narcosis; DMS; Neural Circuits; Hyperlocomotion",
+        "abstract":  "Nitrogen narcosis is a neurological syndrome that manifests when humans or animals encounter hyperbaric nitrogen, resulting in a range of motor, emotional, and cognitive abnormalities. The anterior cingulate cortex (ACC) is known for its significant involvement in regulating motivation, cognition, and action. However, its specific contribution to nitrogen narcosis-induced hyperlocomotion and the underlying mechanisms remain poorly understood. Here we report that exposure to hyperbaric nitrogen notably increased the locomotor activity of mice in a pressure-dependent manner. Concurrently, this exposure induced heightened activation among neurons in both the ACC and dorsal medial striatum (DMS). Notably, chemogenetic inhibition of ACC neurons effectively suppressed hyperlocomotion. Conversely, chemogenetic excitation lowered the hyperbaric pressure threshold required to induce hyperlocomotion. Moreover, both chemogenetic inhibition and genetic ablation of activity-dependent neurons within the ACC reduced the hyperlocomotion. Further investigation revealed that ACC neurons project to the DMS, and chemogenetic inhibition of ACC-DMS projections resulted in a reduction in hyperlocomotion. Finally, nitrogen narcosis led to an increase in local field potentials in the theta frequency band and a decrease in the alpha frequency band in both the ACC and DMS. These results collectively suggest that excitatory neurons within the ACC, along with their projections to the DMS, play a pivotal role in regulating the hyperlocomotion induced by exposure to hyperbaric nitrogen.",
         "added":  "2024-08-19"
     },
     {
@@ -8246,6 +8273,35 @@
         "added":  "2024-02-07"
     },
     {
+        "key":  "MED:38326616",
+        "source":  "MED",
+        "id":  "38326616",
+        "pmid":  "38326616",
+        "pmcid":  "PMC10937396",
+        "doi":  "10.1038/s41586-023-07011-6",
+        "title":  "Spatial transcriptomics reveal neuron-astrocyte synergy in long-term memory.",
+        "authors":  "Sun W, Liu Z, Jiang X, Chen MB, Dong H, Liu J, Südhof TC, Quake SR.",
+        "lastAuthorAffiliation":  "Department of Bioengineering, Stanford University, Stanford, CA, USA. steve@quake-lab.org.",
+        "journal":  "Nature",
+        "year":  "2024",
+        "pubDate":  "2024-02-07",
+        "isPreprint":  false,
+        "isReview":  false,
+        "openAccess":  true,
+        "freeUrl":  "https://europepmc.org/articles/PMC10937396",
+        "citedBy":  161,
+        "isMeeting":  false,
+        "trap2InAbstract":  false,
+        "themes":  [
+                       "cognition",
+                       "peur",
+                       "cocaine_txt"
+                   ],
+        "keywords":  "",
+        "abstract":  "Memory encodes past experiences, thereby enabling future plans. The basolateral amygdala is a centre of salience networks that underlie emotional experiences and thus has a key role in long-term fear memory formation1. Here we used spatial and single-cell transcriptomics to illuminate the cellular and molecular architecture of the role of the basolateral amygdala in long-term memory. We identified transcriptional signatures in subpopulations of neurons and astrocytes that were memory-specific and persisted for weeks. These transcriptional signatures implicate neuropeptide and BDNF signalling, MAPK and CREB activation, ubiquitination pathways, and synaptic connectivity as key components of long-term memory. Notably, upon long-term memory formation, a neuronal subpopulation defined by increased Penk and decreased Tac expression constituted the most prominent component of the memory engram of the basolateral amygdala. These transcriptional changes were observed both with single-cell RNA sequencing and with single-molecule spatial transcriptomics in intact slices, thereby providing a rich spatial map of a memory engram. The spatial data enabled us to determine that this neuronal subpopulation interacts with adjacent astrocytes, and functional experiments show that neurons require interactions with astrocytes to encode long-term memory.",
+        "added":  "2024-02-07"
+    },
+    {
         "key":  "MED:38326610",
         "source":  "MED",
         "id":  "38326610",
@@ -8273,35 +8329,6 @@
                    ],
         "keywords":  "",
         "abstract":  "Animals can learn about sources of danger while minimizing their own risk by observing how others respond to threats. However, the distinct neural mechanisms by which threats are learned through social observation (known as observational fear learning1-4 (OFL)) to generate behavioural responses specific to such threats remain poorly understood. The dorsomedial prefrontal cortex (dmPFC) performs several key functions that may underlie OFL, including processing of social information and disambiguation of threat cues5-11. Here we show that dmPFC is recruited and required for OFL in mice. Using cellular-resolution microendoscopic calcium imaging, we demonstrate that dmPFC neurons code for observational fear and do so in a manner that is distinct from direct experience. We find that dmPFC neuronal activity predicts upcoming switches between freezing and moving state elicited by threat. By combining neuronal circuit mapping, calcium imaging, electrophysiological recordings and optogenetics, we show that dmPFC projections to the midbrain periaqueductal grey (PAG) constrain observer freezing, and that amygdalar and hippocampal inputs to dmPFC opposingly modulate observer freezing. Together our findings reveal that dmPFC neurons compute a distinct code for observational fear and coordinate long-range neural circuits to select behavioural responses.",
-        "added":  "2024-02-07"
-    },
-    {
-        "key":  "MED:38326616",
-        "source":  "MED",
-        "id":  "38326616",
-        "pmid":  "38326616",
-        "pmcid":  "PMC10937396",
-        "doi":  "10.1038/s41586-023-07011-6",
-        "title":  "Spatial transcriptomics reveal neuron-astrocyte synergy in long-term memory.",
-        "authors":  "Sun W, Liu Z, Jiang X, Chen MB, Dong H, Liu J, Südhof TC, Quake SR.",
-        "lastAuthorAffiliation":  "Department of Bioengineering, Stanford University, Stanford, CA, USA. steve@quake-lab.org.",
-        "journal":  "Nature",
-        "year":  "2024",
-        "pubDate":  "2024-02-07",
-        "isPreprint":  false,
-        "isReview":  false,
-        "openAccess":  true,
-        "freeUrl":  "https://europepmc.org/articles/PMC10937396",
-        "citedBy":  161,
-        "isMeeting":  false,
-        "trap2InAbstract":  false,
-        "themes":  [
-                       "cognition",
-                       "peur",
-                       "cocaine_txt"
-                   ],
-        "keywords":  "",
-        "abstract":  "Memory encodes past experiences, thereby enabling future plans. The basolateral amygdala is a centre of salience networks that underlie emotional experiences and thus has a key role in long-term fear memory formation1. Here we used spatial and single-cell transcriptomics to illuminate the cellular and molecular architecture of the role of the basolateral amygdala in long-term memory. We identified transcriptional signatures in subpopulations of neurons and astrocytes that were memory-specific and persisted for weeks. These transcriptional signatures implicate neuropeptide and BDNF signalling, MAPK and CREB activation, ubiquitination pathways, and synaptic connectivity as key components of long-term memory. Notably, upon long-term memory formation, a neuronal subpopulation defined by increased Penk and decreased Tac expression constituted the most prominent component of the memory engram of the basolateral amygdala. These transcriptional changes were observed both with single-cell RNA sequencing and with single-molecule spatial transcriptomics in intact slices, thereby providing a rich spatial map of a memory engram. The spatial data enabled us to determine that this neuronal subpopulation interacts with adjacent astrocytes, and functional experiments show that neurons require interactions with astrocytes to encode long-term memory.",
         "added":  "2024-02-07"
     },
     {
@@ -13240,7 +13267,7 @@
         "isReview":  false,
         "openAccess":  true,
         "freeUrl":  "https://europepmc.org/articles/PMC7481042",
-        "citedBy":  94,
+        "citedBy":  96,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
@@ -13488,7 +13515,7 @@
         "isReview":  true,
         "openAccess":  true,
         "freeUrl":  "https://www.ncbi.nlm.nih.gov/pmc/articles/5810937",
-        "citedBy":  145,
+        "citedBy":  148,
         "isMeeting":  false,
         "trap2InAbstract":  false,
         "themes":  [
